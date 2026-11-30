@@ -1,0 +1,19 @@
+{
+  "manufacturer": "Fairphone",
+  "brand": "Fairphone",
+  "model": "Fairphone 6",
+  "device": "FP6",
+  "product": "lineage_FP6",
+  "fingerprint": "Fairphone\/FP6\/FP6:16\/FP6.QREL.16.115.0\/WS1R:user\/release-keys",
+  "release": "16",
+  "securityPatch": "2026-11-01",
+  "sdkInt": 36,
+  "firstApiLevel": 35,
+  "hardwareAttestationSupported": true,
+  "appAttestKeySupported": true,
+  "strongBox": false,
+  "appVersion": "0.1.0",
+  "appSigningCertificateDigests": [
+    "477cf555b636125b7bdaf126b694f3b990fdc4f8ae5247fdd29296becd160053"
+  ]
+}
