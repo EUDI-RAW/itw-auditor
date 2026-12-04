@@ -1,0 +1,19 @@
+{
+  "manufacturer": "samsung",
+  "brand": "samsung",
+  "model": "SM-T515",
+  "device": "gta3xl",
+  "product": "gta3xleea",
+  "fingerprint": "samsung\/gta3xleea\/gta3xl:11\/RP1A.200720.012\/T515XXU8CVL1:user\/release-keys",
+  "release": "11",
+  "securityPatch": "2022-12-01",
+  "sdkInt": 30,
+  "firstApiLevel": 28,
+  "hardwareAttestationSupported": true,
+  "appAttestKeySupported": false,
+  "strongBox": false,
+  "appVersion": "0.1.0",
+  "appSigningCertificateDigests": [
+    "477cf555b636125b7bdaf126b694f3b990fdc4f8ae5247fdd29296becd160053"
+  ]
+}
