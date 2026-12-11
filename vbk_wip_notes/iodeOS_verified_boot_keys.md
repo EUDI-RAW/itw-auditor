@@ -1,8 +1,10 @@
-# iodéOS AVB keys: Fairphone 6, Shift8, Pixel 9a
+# iodéOS AVB keys: Fairphone 6, Shift8, Pixel 9a, Volla Phone Plinius
 
 **Analysis date:** 11 December 2026
-**Subject:** AVB keys of the latest official iodéOS fastboot packages for three devices
-**Outcome in short:** iodé uses **a different key for each device**, and ships it in the package as `avb_custom_key-<codename>.bin`, to be loaded into the bootloader. None of the keys is a public test key, and none matches a key we already know. On all three models the locked OS should report the **yellow** state (custom key).
+**Subject:** AVB keys of the latest official iodéOS fastboot packages for four devices
+**Outcome in short:**
+- **Fairphone 6, Shift8, Pixel 9a:** iodé uses **a different key for each device**, and ships it in the package as `avb_custom_key-<codename>.bin`, to be loaded into the bootloader. None of these keys is a public test key, and none matches a key we already know. The locked OS should report the **yellow** state (custom key).
+- **Volla Phone Plinius:** the `vbmeta` is signed with the **public AOSP test key `testkey_rsa2048`**, the same as VollaOS, and the `lk` bootloader contains it as a trusted key. The device should report **green** with a test key (section 10).
 
 ---
 
@@ -15,13 +17,16 @@ The packages come from iodé's official list of fastboot packages (`https://gitl
 | Fairphone (Gen. 6) | `FP6` | iodéOS 7.11, 20261205 | `fe285e0f0bc455c85f7d5a61b82bf8b3de5f073e5a56643a2ce0be39cc4ac20d` |
 | Shift8 | `otter` | iodéOS 8.0, 20261204 | `39f013e3d7ff9b6a5129bf5869370ffa59e2d98b5579234bc5285a533796f36c` |
 | Google Pixel 9a | `tegu` | iodéOS 8.0, 20261204 | `8db045e41761627b06fbf9eb04a7958744ae767016afc12011c5a7c8257df4da` |
+| Volla Phone Plinius | `ansuz` | iodéOS 7.11, 20261204 | `21bf4f942010770f7de51ed2cc72f3c3de6180ff0628a6c8a2e41120ac3df084` |
 
 Zip contents:
 - **FP6:** `vbmeta`, `vbmeta_system`, `boot`, `init_boot`, `recovery`, `vendor_boot`, `keymaster`, `avb_custom_key-FP6.bin`;
 - **otter:** `vbmeta`, `vbmeta_system`, `boot`, `vendor_boot`, `keymaster`, `avb_custom_key-otter.bin`;
 - **tegu:** `vbmeta`, `vbmeta_system`, `vbmeta_vendor`, `boot`, `init_boot`, `vendor_boot`, `bootloader-tegu-tegu-17.0-15819938.img`, `avb_custom_key-tegu.bin`.
 
-The Volla Phone Plinius (`ansuz`) is not included. iodé sells it with iodéOS preinstalled, but in the paid edition, and no downloadable package exists.
+- **ansuz:** `vbmeta`, `vbmeta_system`, `vbmeta_vendor`, `boot`, `init_boot`, `vendor_boot`, `lk`, `preloader`, `tee`. **No `avb_custom_key` file.**
+
+iodé sells the Volla Phone Plinius with iodéOS preinstalled, and it is not among the devices on which users can install the free packages themselves, but its fastboot package is in the same list. Sections 3-7 cover FP6, otter and tegu; the Volla is covered in section 10.
 
 ## 2. Method
 
@@ -120,6 +125,45 @@ S=/home/user/FP6_eOS_AVB_verification
 for d in /home/user/iodeOS_AVB_analysis/images/iode-*; do
   python3 -I $S/verifica_avb.py "$d"
   python3 -I $S/avb_info.py "$d"/vbmeta*.img
-  sha256sum "$d"/avb_custom_key-*.bin
+  ls "$d"/avb_custom_key-*.bin >/dev/null 2>&1 && sha256sum "$d"/avb_custom_key-*.bin
 done
 ```
+
+## 10. Volla Phone Plinius (`ansuz`)
+
+A MediaTek device. `verifica_avb.py` reports **RISULTATO: tutto coerente** (all consistent): signatures are valid, chained keys match, and the hashes of `boot`, `init_boot` and `vendor_boot` match.
+
+### 10.1 Keys
+
+| Role | Partitions | SHA-256 of the key | Notes |
+|---|---|---|---|
+| **Main** (expected `verifiedBootKey`) | `vbmeta` | `22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c` | **AOSP `testkey_rsa2048`** (`external/avb/test/data/testkey_rsa2048.pem`), RSA-2048, SHA-1 `cdbb77177f731920bbe0a0f94f84d9038ae0617d`: its private key is public |
+| Chain | `boot` | `0f6bdad7e8e418f9070d2319fa91985b467162cca834e0d974a58e4b0fcea461` | unknown |
+| Chain | `vbmeta_system`, `vbmeta_vendor` | `59209ef42e61e84d1d6628d6f8e29c9add3a428e6d45c1a2089f2eff7d30b1d0` | unknown |
+
+| | Value |
+|---|---|
+| vbmeta digest (expected `verifiedBootHash`) | `7d07c2e7eda72e0b16337ad5dddb99560c40858dace69cd4990ac1669b0286ab` |
+| Rollback index | `boot` 0; `vbmeta_system` and `vbmeta_vendor` 1793491200 (2026-11-01) |
+| Fingerprint | `volla/lineage_ansuz/ansuz:16/BP4A.251205.006/eng.androi:user/release-keys` |
+| Security patch | `system` 2026-11-01, `vendor` **2025-05-05**, `init_boot` **2024-04-05** |
+
+### 10.2 Why there is no `avb_custom_key`
+
+On MediaTek devices the trusted AVB key is compiled into the `lk` bootloader, instead of being loaded into a partition as on Pixels and on the Qualcomm devices of Fairphone and Shift.
+
+- **The `lk.img` file of the package contains the RSA modulus of `testkey_rsa2048`.** The bootloader therefore treats the test key as a trusted key and boots this build in the **green** state.
+- The strings of `lk.img` confirm it: `androidboot.verifiedbootstate=green` and the MediaTek bootloader unlock prompt.
+- It is the same scheme as VollaOS: in the Volla registry, 44 builds out of 45 are signed with `testkey_rsa2048` and are green (note `AVB_test_keys/AOSP_AVB_test_keys_EN.md`).
+- `tee.img` is MediaTek's ARM Trusted Firmware (`atf`) and `preloader.img` is the first boot stage (`UFS_BOOT`). They do not contain the AVB key.
+- The images don't tell whether `lk` is Volla's original one or a rebuilt version. Its strings don't mention iodé.
+
+### 10.3 Consequences
+
+1. **The Volla running iodéOS should attest the green state with `verifiedBootKey` = `22de3994…77c8c`**, i.e. a public test key.
+2. **The verified boot guarantee is void.** Anyone can sign with that key a `vbmeta` that the bootloader accepts in the green state, even with a locked bootloader. It is the same problem as Volla devices running VollaOS.
+3. **Our checks handle it as follows:**
+   - **io-wallet:** the hardware key attestation fallback **rejects** it, because the key is in the AOSP blocklist and the fallback applies it to the green state too. The standard flow relies on Play Integrity: a device running iodéOS doesn't have certified Google services, so the verdict shouldn't pass.
+   - **ITW Att Auditor:** reports an AOSP test key warning.
+4. **Outdated firmware:** the `vendor` patch is from May 2025 and the `init_boot` one from April 2024.
+5. **Worth raising with iodé**, together with the m2m list request: this model should be signed with its own key, like FP6, otter and tegu.
