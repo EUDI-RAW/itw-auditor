@@ -1,0 +1,125 @@
+# VollaOS AVB keys: five Volla devices
+
+**Analysis date:** 12 December 2026
+**Subject:** AVB keys and bootloaders of the latest VollaOS factory images distributed through UBports Installer, to check what emerged on the Volla Phone Plinius (iodéOS) and the Volla Tablet (/e/OS)
+**Outcome in short:** **confirmed across the whole line.** All five VollaOS builds sign the top-level `vbmeta` with the **public AOSP test key `testkey_rsa2048`**, and all five `lk` bootloaders contain its RSA modulus as a trusted key. Volla devices therefore report **green with a test key**, whatever the OS: VollaOS, /e/OS or iodéOS.
+
+---
+
+## 1. Packages
+
+Volla does not publish the package links directly, but uses them with UBports Installer for installs and restores. The URLs come from the UBports Installer device configs (`https://github.com/ubports/installer-configs/tree/master/v2/devices`). 
+
+So I've downloaded the factory images and supplied the extracted partitions to the check-scripts.
+
+| Model | Codename | Original package | VollaOS | SHA-256 of the supplied zip |
+|---|---|---|---|---|
+| Volla Phone 22 | `mimameid` | `volla-12.1-20240228-stable-BOOTSTRAP-mimameid.zip` | 12.1 (Android 12) | `2e3e74a01749b81dc64105464815d7979c020d0f88f43954ce5fcebff626278d` |
+| Volla Phone Quintus | `algiz` | `volla-14.0-20241124-stable-BOOTSTRAP-algiz.zip` | 14.0 (Android 14) | `db80448b5b11ebac09a38c11667efe4f716b51ce661547bf1903880cfb5d125c` |
+| Volla Phone X23 | `vidofnir` | `volla-14.0-20250128-stable-BOOTSTRAP-vidofnir.zip` | 14.0 (Android 14) | `b856461f50dbb34e4c62e8d4303b3bb815ec5f5d0ca86039d300c7a312bd5a00` |
+| Volla Tablet | `mimir` | `volla-14.0-20250130-stable-BOOTSTRAP-mimir.zip` | 14.0 (Android 14) | `ccff104d1b3d5698bc941308550decefd918db6318e0cf65f596d7c3ce2a94dc` |
+| Volla Phone Plinius | `ansuz` | `volla-15.0-20260324-stable-BOOTSTRAP-ansuz.zip` | 15.0 (Android 15) | `eb34e0ab7bc47d5e4283d0f779c0c3e4f0b5c9fa9170e1935d6ede829b84a9dd` |
+
+The sixth device in the Volla registry has no package available through UBports Installer.
+
+**Method:** the same scripts as in the previous analyses:
+- `verifica_avb.py` and `avb_info.py` in `/home/user/FP6_eOS_AVB_verification/`;
+- `cerca_chiave_bootloader.py` in `/home/user/Murena_relockable_AVB/`.
+
+The scripts print their messages in Italian.
+
+## 2. Results
+
+`verifica_avb.py` reports **RISULTATO: tutto coerente** (all consistent) for all five packages: signatures are valid, chained keys match, and hashes match for every supplied image (`dtbo`, `vendor_boot` and `init_boot` where present).
+
+| Codename | `vbmeta` key | Modulus in `lk` | Expected state | Rollback index (`boot` / system and vendor) | vbmeta digest (expected `verifiedBootHash`) |
+|---|---|:---:|---|---|---|
+| `mimameid` | `testkey_rsa2048` | ✅ | green | 0 / 2024-02-05 | `d8b7ef0314c6f46faf7bcf1b895c72654eb21085ff8379ad5134ca496cb60662` |
+| `algiz` | `testkey_rsa2048` | ✅ | green | 0 / 2024-11-01 | `868aa90e3334b6776b53457ce2d5d08a76b08051ec000c07635c0a98e852ec22` |
+| `vidofnir` | `testkey_rsa2048` | ✅ | green | 0 / 2025-01-01 | `aae3b0a01a11d80bc5c3884b1f74bab035122f0d8847607714a9073b52ea4f56` |
+| `mimir` | `testkey_rsa2048` | ✅ | green | 0 / 2024-12-01 | `829215ef2636a5c275f147ff3bb7e4f87f2b0d89ccc174980ce6c8496fc190dd` |
+| `ansuz` | `testkey_rsa2048` | ✅ | green | 0 / 2026-02-01 | `2fea70e01b5d3a324c502da8313c74892a47d94906c521b24cc49fe7ef7083ba` |
+
+`testkey_rsa2048` = `22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c` (SHA-1 `cdbb77177f731920bbe0a0f94f84d9038ae0617d`), i.e. AOSP's `external/avb/test/data/testkey_rsa2048.pem`. Its private key is public.
+
+**The Volla device registry (test backend) confirms this with real data:** 44 VollaOS builds out of 45 report green with `verifiedBootKey` = `22de3994…`.
+
+### 2.1 Chain keys
+
+All five builds use the **same three keys** (RSA-2048) for the chained partitions:
+
+| Partition | SHA-256 of the key |
+|---|---|
+| `boot` | `75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d` |
+| `vbmeta_system` | `8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2` |
+| `vbmeta_vendor` | `2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af` |
+
+- **They are the same keys as /e/OS 4.5.1 on the Volla Tablet.** iodéOS on the Plinius uses its own keys instead (`0f6bdad7…` for `boot`, `59209ef4…` for `vbmeta_system` and `vbmeta_vendor`).
+- They are neither test keys nor known keys. The packages don't tell whether Volla shared them with Murena or whether they come from a common base, for instance the manufacturer's configuration.
+- They matter little for security: with a test key as the main key, anyone can sign a new `vbmeta` pinning any chained keys.
+
+### 2.2 Build properties
+
+| Codename | Fingerprint | `system` patch | `vendor` patch |
+|---|---|---|---|
+| `mimameid` | `volla/lineage_mimameid/mimameid:12/SQ3A.220705.004/92:user/**dev-keys**` | 2024-02-05 | 2023-05-05 |
+| `algiz` | `volla/algiz/algiz:14/AP2A.240905.003/19:user/release-keys` | 2024-11-01 | 2024-03-05 |
+| `vidofnir` | `volla/vidofnir/vidofnir:14/AP2A.240905.003/43:user/release-keys` | 2025-01-01 | 2024-01-05 |
+| `mimir` | `volla/mimir/mimir:14/AP2A.240905.003/37:user/release-keys` | 2024-12-01 | 2024-02-05 |
+| `ansuz` | `volla/ansuz/ansuz:15/BP1A.250505.005/58-volla-15.0:user/release-keys` | 2026-02-01 | 2025-05-05 |
+
+- **`mimameid` is a `dev-keys` build:** the Android platform signing keys are the development ones too. It is the latest build available for that model (February 2024).
+- The factory images available through UBports Installer are dated: the most recent is from March 2026 (`ansuz`).
+
+### 2.3 `lk` bootloaders
+
+| Package | Size | SHA-256 (start) | `testkey_rsa2048` modulus |
+|---|---:|---|:---:|
+| VollaOS `mimameid` | 1,732,160 | `a478783142c6414e…` | ✅ |
+| VollaOS `algiz` | 1,472,224 | `89144929eeac781c…` | ✅ |
+| VollaOS `vidofnir` | 3,009,840 | `c4e983d3c6863eee…` | ✅ |
+| VollaOS `mimir` | 2,191,904 | `a2d40ee8653dcea6…` | ✅ |
+| VollaOS `ansuz` | 2,862,192 | `d01c8a1691d7f772…` | ✅ |
+| /e/OS 4.5.1 `mimir` | 3,012,288 | `0676010c2271b1b6…` | ✅ |
+| iodéOS 7.11 `ansuz` | 3,268,608 | `6c50ef0c6d0009e8…` | ✅ |
+
+- **/e/OS and iodéOS ship `lk` images that differ from VollaOS's** for the same model, but with the same trusted key: `testkey_rsa2048`.
+- The strings of two `lk` images (VollaOS `vidofnir` and /e/OS `mimir`) mention Gigaset, probably as the hardware manufacturer.
+
+## 3. Comparison between OSes on Volla devices
+
+| | VollaOS (5 models) | /e/OS 4.5.1 (`mimir`) | iodéOS 7.11 (`ansuz`) |
+|---|---|---|---|
+| `vbmeta` key | `testkey_rsa2048` | `testkey_rsa2048` | `testkey_rsa2048` |
+| Trusted key in `lk` | `testkey_rsa2048` | `testkey_rsa2048` | `testkey_rsa2048` |
+| Chained keys | `75521791…`, `8ed23080…`, `2e3ed216…` | the same as VollaOS | own keys (`0f6bdad7…`, `59209ef4…`) |
+| Rollback index | `boot` 0, system and vendor dated | **0 everywhere** | `boot` 0, system and vendor 2026-11-01 |
+| Expected state | green with a test key | green with a test key | green with a test key |
+
+## 4. Conclusions
+
+1. **Confirmed:** on every Volla device examined, the `lk` bootloader trusts the public test key `testkey_rsa2048`, and every OS (VollaOS, /e/OS, iodéOS) signs the top-level `vbmeta` with it. The real data in the Volla registry (44 builds out of 45) agree.
+2. **The problem lies in the Volla bootloader, not in the OSes.** As long as `lk` only accepts `testkey_rsa2048`, no OS can be green with its own key. Anyone, even with a locked bootloader, can sign with that key an OS that the device boots and attests as green.
+3. **In our checks:**
+   - **io-wallet:** the hardware key attestation fallback rejects every Volla device, because the AOSP blocklist applies to the green state too. In the standard flow Play Integrity shouldn't pass, because these OSes don't have certified Google services. So Volla devices are not supported today.
+   - **ITW Att Auditor:** AOSP test key warning on all of them.
+4. **To ask Volla:**
+   - whether it plans to ship an `lk` with its own key, i.e. a production AVB key instead of `testkey_rsa2048`;
+   - what the `952a0d4b…` key is, seen in the registry for a single `ansuz` build (build 117): it might be a trial of a switch to a production key;
+   - why the chained keys are also the same on every model and on /e/OS.
+
+## 5. Limitations
+
+- I verified that the key's modulus is present in `lk`, not the code that uses it, nor that `lk` is accepted by the preloader through the MediaTek secure boot chain.
+- The green state is confirmed by the Volla registry data, not by an attestation export analysed directly.
+
+## 6. Reproduction
+
+```bash
+S=/home/user/FP6_eOS_AVB_verification
+for d in /home/user/VollaOS_AVB_analysis/images/volla-*; do
+  python3 -I $S/verifica_avb.py "$d"
+  python3 -I $S/avb_info.py "$d"/vbmeta*.img
+  python3 -I /home/user/Murena_relockable_AVB/cerca_chiave_bootloader.py "$d"
+done
+```
