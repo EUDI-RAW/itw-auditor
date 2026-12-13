@@ -1,8 +1,8 @@
-# VollaOS AVB keys: five Volla devices
+# VollaOS AVB keys: seven Volla devices
 
-**Analysis date:** 12 December 2026
+**Analysis date:** 12 December 2026 (Volla Phone and Volla Phone X added on 13 December 2026)
 **Subject:** AVB keys and bootloaders of the latest VollaOS factory images distributed through UBports Installer, to check what emerged on the Volla Phone Plinius (iodéOS) and the Volla Tablet (/e/OS)
-**Outcome in short:** **confirmed across the whole line.** All five VollaOS builds sign the top-level `vbmeta` with the **public AOSP test key `testkey_rsa2048`**, and all five `lk` bootloaders contain its RSA modulus as a trusted key. Volla devices therefore report **green with a test key**, whatever the OS: VollaOS, /e/OS or iodéOS.
+**Outcome in short:** **confirmed across the whole line.** All seven VollaOS builds sign the top-level `vbmeta` with the **public AOSP test key `testkey_rsa2048`**, and all seven `lk` bootloaders contain its RSA modulus as a trusted key. On the Volla Phone X the top-level `vbmeta` is not a partition of its own, but sits in the AVB footer of `boot.img` (section 2.4). Volla devices therefore report **green with a test key**, whatever the OS: VollaOS, /e/OS or iodéOS.
 
 ---
 
@@ -19,8 +19,12 @@ So I've downloaded the factory images and supplied the extracted partitions to t
 | Volla Phone X23 | `vidofnir` | `volla-14.0-20250128-stable-BOOTSTRAP-vidofnir.zip` | 14.0 (Android 14) | `b856461f50dbb34e4c62e8d4303b3bb815ec5f5d0ca86039d300c7a312bd5a00` |
 | Volla Tablet | `mimir` | `volla-14.0-20250130-stable-BOOTSTRAP-mimir.zip` | 14.0 (Android 14) | `ccff104d1b3d5698bc941308550decefd918db6318e0cf65f596d7c3ce2a94dc` |
 | Volla Phone Plinius | `ansuz` | `volla-15.0-20260324-stable-BOOTSTRAP-ansuz.zip` | 15.0 (Android 15) | `eb34e0ab7bc47d5e4283d0f779c0c3e4f0b5c9fa9170e1935d6ede829b84a9dd` |
+| Volla Phone | `yggdrasil` | `volla-12.1-20240228-stable-BOOTSTRAP-yggdrasil.zip` | 12.1 (Android 12) | `3b337e12ef2d9dc95b1decfeaf0f1531da46a8ae6a765dd47c4c05aa73dd73c6` (original package) |
+| Volla Phone X | `yggdrasilx` | `volla-12.1-20240229-stable-BOOTSTRAP-yggdrasilx.zip` | 12.1 (Android 12) | `c748aecb99ad3564cbc8d08dc040a32d8c27c0b93e22f9ea520a26b026b79cf9` (original package) |
 
 The sixth device in the Volla registry has no package available through UBports Installer.
+
+Volla Phone and Volla Phone X, the two first-generation models, were analysed with `avb_firmware_audit.py` (`/home/user/OS_firmware_references/`), run on the original packages. The script checked the SHA-256 of the downloaded zip against the one in the UBports configs, shown in the table.
 
 **Method:** the same scripts as in the previous analyses:
 - `verifica_avb.py` and `avb_info.py` in `/home/user/FP6_eOS_AVB_verification/`;
@@ -39,6 +43,8 @@ The scripts print their messages in Italian.
 | `vidofnir` | `testkey_rsa2048` | ✅ | green | 0 / 2025-01-01 | `aae3b0a01a11d80bc5c3884b1f74bab035122f0d8847607714a9073b52ea4f56` |
 | `mimir` | `testkey_rsa2048` | ✅ | green | 0 / 2024-12-01 | `829215ef2636a5c275f147ff3bb7e4f87f2b0d89ccc174980ce6c8496fc190dd` |
 | `ansuz` | `testkey_rsa2048` | ✅ | green | 0 / 2026-02-01 | `2fea70e01b5d3a324c502da8313c74892a47d94906c521b24cc49fe7ef7083ba` |
+| `yggdrasil` | `testkey_rsa2048` | ✅ | green | **0 everywhere** | can't be computed (chain in `system` and `vendor`) |
+| `yggdrasilx` | `testkey_rsa2048`, in the `boot.img` footer | ✅ | green | **0 everywhere** | can't be computed (chain in `system` and `vendor`) |
 
 `testkey_rsa2048` = `22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c` (SHA-1 `cdbb77177f731920bbe0a0f94f84d9038ae0617d`), i.e. AOSP's `external/avb/test/data/testkey_rsa2048.pem`. Its private key is public.
 
@@ -46,7 +52,7 @@ The scripts print their messages in Italian.
 
 ### 2.1 Chain keys
 
-All five builds use the **same three keys** (RSA-2048) for the chained partitions:
+The five most recent builds use the **same three keys** (RSA-2048) for the chained partitions. For the two first-generation models the chained keys are in `system` and `vendor`, which the script doesn't extract:
 
 | Partition | SHA-256 of the key |
 |---|---|
@@ -67,7 +73,11 @@ All five builds use the **same three keys** (RSA-2048) for the chained partition
 | `vidofnir` | `volla/vidofnir/vidofnir:14/AP2A.240905.003/43:user/release-keys` | 2025-01-01 | 2024-01-05 |
 | `mimir` | `volla/mimir/mimir:14/AP2A.240905.003/37:user/release-keys` | 2024-12-01 | 2024-02-05 |
 | `ansuz` | `volla/ansuz/ansuz:15/BP1A.250505.005/58-volla-15.0:user/release-keys` | 2026-02-01 | 2025-05-05 |
+| `yggdrasil` | `volla/lineage_yggdrasil/yggdrasil:12/SQ3A.220705.004/45:user/**dev-keys**` | — | — |
+| `yggdrasilx` | `volla/lineage_yggdrasilx/yggdrasilx:12/SQ3A.220705.004/90:user/**dev-keys**` | — | — |
 
+- **Volla Phone and Volla Phone X don't report a patch level:** their vbmeta images, made with `avbtool 1.2.0`, have no `security_patch` properties. According to Volla's release notes, the 28-29 February 2024 build includes the February 2024 patches.
+- **Volla Phone and Volla Phone X are `dev-keys` builds too.**
 - **`mimameid` is a `dev-keys` build:** the Android platform signing keys are the development ones too. It is the latest build available for that model (February 2024).
 - The factory images available through UBports Installer are dated: the most recent is from March 2026 (`ansuz`).
 
@@ -80,25 +90,38 @@ All five builds use the **same three keys** (RSA-2048) for the chained partition
 | VollaOS `vidofnir` | 3,009,840 | `c4e983d3c6863eee…` | ✅ |
 | VollaOS `mimir` | 2,191,904 | `a2d40ee8653dcea6…` | ✅ |
 | VollaOS `ansuz` | 2,862,192 | `d01c8a1691d7f772…` | ✅ |
+| VollaOS `yggdrasil` | — | — (user's analysis with the script) | ✅ |
+| VollaOS `yggdrasilx` | — | — (user's analysis with the script) | ✅ |
 | /e/OS 4.5.1 `mimir` | 3,012,288 | `0676010c2271b1b6…` | ✅ |
 | iodéOS 7.11 `ansuz` | 3,268,608 | `6c50ef0c6d0009e8…` | ✅ |
 
 - **/e/OS and iodéOS ship `lk` images that differ from VollaOS's** for the same model, but with the same trusted key: `testkey_rsa2048`.
 - The strings of two `lk` images (VollaOS `vidofnir` and /e/OS `mimir`) mention Gigaset, probably as the hardware manufacturer.
 
+### 2.4 First generation: vbmeta in the `boot.img` footer and chain in `system`/`vendor`
+
+The two first-generation models use an older AVB layout than the other five.
+
+- **Volla Phone (`yggdrasil`):** `vbmeta.img` exists and is signed with `testkey_rsa2048`, but it doesn't delegate to `vbmeta_system` and `vbmeta_vendor`. It delegates directly to **`system` and `vendor`**, which hold their own vbmeta in their AVB footer.
+- **Volla Phone X (`yggdrasilx`):** **the package has no `vbmeta.img`.** The package contains `boot`, `dtbo`, `lk`, `logo`, `md1dsp`, `md1img`, `preloader`, `recovery`, `spmfw`, `sspm`, `system`, `tee` and `vendor`. The top-level vbmeta is the one in the **AVB footer of `boot.img`**: signed with `testkey_rsa2048`, it in turn delegates to `system` and `vendor`. This is the layout libavb expects when a device has no vbmeta partition: the vbmeta in the `boot` footer acts as the top-level vbmeta.
+- **In both cases:**
+  - the `lk` bootloader contains the `testkey_rsa2048` modulus, so the expected state is green with a test key;
+  - **the rollback index is 0 on every vbmeta read**, so there is no protection against older builds;
+  - the vbmeta digest can't be computed and the chained keys are unknown, because `system` and `vendor` were not extracted (on the Volla Phone X they weigh about 3 GB and 420 MB).
+
 ## 3. Comparison between OSes on Volla devices
 
-| | VollaOS (5 models) | /e/OS 4.5.1 (`mimir`) | iodéOS 7.11 (`ansuz`) |
+| | VollaOS (7 models) | /e/OS 4.5.1 (`mimir`) | iodéOS 7.11 (`ansuz`) |
 |---|---|---|---|
 | `vbmeta` key | `testkey_rsa2048` | `testkey_rsa2048` | `testkey_rsa2048` |
 | Trusted key in `lk` | `testkey_rsa2048` | `testkey_rsa2048` | `testkey_rsa2048` |
-| Chained keys | `75521791…`, `8ed23080…`, `2e3ed216…` | the same as VollaOS | own keys (`0f6bdad7…`, `59209ef4…`) |
-| Rollback index | `boot` 0, system and vendor dated | **0 everywhere** | `boot` 0, system and vendor 2026-11-01 |
+| Chained keys | `75521791…`, `8ed23080…`, `2e3ed216…` (first generation: in `system`/`vendor`, not extracted) | the same as VollaOS | own keys (`0f6bdad7…`, `59209ef4…`) |
+| Rollback index | `boot` 0, system and vendor dated; **0 everywhere** on the first generation | **0 everywhere** | `boot` 0, system and vendor 2026-11-01 |
 | Expected state | green with a test key | green with a test key | green with a test key |
 
 ## 4. Conclusions
 
-1. **Confirmed:** on every Volla device examined, the `lk` bootloader trusts the public test key `testkey_rsa2048`, and every OS (VollaOS, /e/OS, iodéOS) signs the top-level `vbmeta` with it. The real data in the Volla registry (44 builds out of 45) agree.
+1. **Confirmed on all seven models:** on every Volla device examined, the `lk` bootloader trusts the public test key `testkey_rsa2048`, and every OS (VollaOS, /e/OS, iodéOS) signs the top-level `vbmeta` with it. The real data in the Volla registry (44 builds out of 45) agree.
 2. **The problem lies in the Volla bootloader, not in the OSes.** As long as `lk` only accepts `testkey_rsa2048`, no OS can be green with its own key. Anyone, even with a locked bootloader, can sign with that key an OS that the device boots and attests as green.
 3. **In our checks:**
    - **io-wallet:** the hardware key attestation fallback rejects every Volla device, because the AOSP blocklist applies to the green state too. In the standard flow Play Integrity shouldn't pass, because these OSes don't have certified Google services. So Volla devices are not supported today.
@@ -112,6 +135,7 @@ All five builds use the **same three keys** (RSA-2048) for the chained partition
 
 - I verified that the key's modulus is present in `lk`, not the code that uses it, nor that `lk` is accepted by the preloader through the MediaTek secure boot chain.
 - The green state is confirmed by the Volla registry data, not by an attestation export analysed directly.
+- For Volla Phone and Volla Phone X: analysis run with `avb_firmware_audit.py`. `system` and `vendor` were not analysed, so the part of the chain they hold is not verified.
 
 ## 6. Reproduction
 
@@ -122,4 +146,11 @@ for d in /home/user/VollaOS_AVB_analysis/images/volla-*; do
   python3 -I $S/avb_info.py "$d"/vbmeta*.img
   python3 -I /home/user/Murena_relockable_AVB/cerca_chiave_bootloader.py "$d"
 done
+```
+
+For all seven models, downloading the original packages:
+
+```bash
+python3 -I /home/user/OS_firmware_references/avb_firmware_audit.py \
+  /home/user/OS_firmware_references/VollaOS_devices_20261213.json --select all --workdir VollaOS_avb_audit
 ```
