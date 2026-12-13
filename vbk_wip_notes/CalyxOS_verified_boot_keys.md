@@ -51,7 +51,7 @@ The values are shown in lowercase. On the website the Fairphone values are in up
   - the [CalyxOS/releases](https://gitlab.com/CalyxOS/releases) repository, mirrored on GitHub, only contains signatures and checksums of the files, not the AVB keys.
 - **The stated purpose is a visual check**: comparing the fingerprint shown on the warning screen at each boot with the one in the table. The page doesn't mention hardware attestation and there is no verification service.
 - **Difference with GrapheneOS**: GrapheneOS also publishes its keys in its attestation compatibility guide and embeds them in the Auditor app, with a dedicated attestation service. Nothing equivalent exists for CalyxOS.
-- **Not verified**: whether the 64-character values actually match the official builds. This would require an attestation from a device running official CalyxOS.
+- **Verified on the packages (13 December 2026)**: the 20 64-character values match the vbmeta key of the official CalyxOS 8.0.6.20 factory packages (`CalyxOS_AVB_keys_factory_packages.md`). A real attestation from a device running official CalyxOS is still needed to confirm it.
 
 ## Contacts
 
