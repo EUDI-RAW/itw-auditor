@@ -13,7 +13,7 @@
 - ⚠️ **needs an m2m allowlist:** yellow state with a key that is not in any allowlist today
 - ⛔ **key in the blocklist:** public AOSP or manufacturer test key
 - — device not supported by the OS
-.
+
 | Device | Codename | CalyxOS | /e/OS | GrapheneOS | iodéOS | VollaOS |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | Google Pixel 3 | `blueline` | — | — | — | ⚠️ | — |
@@ -47,11 +47,11 @@
 | Google Pixel Tablet | `tangorpro` | ⚠️ |     ⚠️ [1] | ✅ | — | — |
 | **Total** ✅ / ⚠️ / ⛔ | | 0 / 17 / 0 | 0 / 3 / 0 | 25 / 0 / 0 | 0 / 17 / 0 | 0 / 0 / 0 |
 .
-**Notes:**
-
-- **[1]** /e/OS on Pixels: the key to be loaded as avb_custom_key is not in the package but is published separately (images.ecloud.global/stable/pkmd_pixel.bin, = bf7cb6d5…); once relocked, the Pixel is yellow and needs the allowlist.
-
-- **[2]** Pixel 11: vbmeta signed with ML-DSA-65 (verifiedBootKey = SHA-256 of the AVB blob, already in the allowlist).
+> **Notes:**
+> 
+> - **[1]** /e/OS on Pixels: the key to be loaded as avb_custom_key is not in the package but is published separately (images.ecloud.global/stable/pkmd_pixel.bin, = bf7cb6d5…); once relocked, the Pixel is yellow and needs the allowlist.
+> 
+> - **[2]** Pixel 11: vbmeta signed with ML-DSA-65 (verifiedBootKey = SHA-256 of the AVB blob, already in the allowlist).
 
 -------
 
@@ -62,7 +62,7 @@
 - ⚠️ **needs an m2m allowlist:** yellow state with a key that is not in any allowlist today;
 - ⛔ **key in the blocklist:** public AOSP or manufacturer test key;
 - — device not supported by the OS.
-.
+
 | Device | Codename | CalyxOS | /e/OS | GrapheneOS | iodéOS | VollaOS |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | Fairphone 3/3+ | `FP3` | — |        ⛔ [3][4] | — |        ⛔ [3][4] | — |
@@ -88,12 +88,12 @@
 | Volla Tablet | `mimir` | — |     ⛔ [6] | — | — |     ⛔ [6] |
 | **Total** ✅ / ⚠️ / ⛔ | | 0 / 3 / 0 | 8 / 0 / 3 | 0 / 0 / 0 | 0 / 8 / 2 | 0 / 0 / 7 |
 .
-**Notes:**
-
-- **[3]** AOSP test key `testkey_rsa4096` trusted by the manufacturer's bootloader: green state, but the key is in the blocklist.
-
-- **[4]** Fairphone 3: besides the test key, the vbmeta has the hashtree disabled (flags = 1).
-
-- **[5]** Green state confirmed by a real attestation (ITW ATT Auditor).
-
-- **[6]** AOSP test key `testkey_rsa2048` trusted by the manufacturer's bootloader: green state, but the key is in the blocklist.
+> **Notes:**
+> 
+> - **[3]** AOSP test key `testkey_rsa4096` trusted by the manufacturer's bootloader: green state, but the key is in the blocklist.
+> 
+> - **[4]** Fairphone 3: besides the test key, the vbmeta has the hashtree disabled (flags = 1).
+> 
+> - **[5]** Green state confirmed by a real attestation (ITW ATT Auditor).
+> 
+> - **[6]** AOSP test key `testkey_rsa2048` trusted by the manufacturer's bootloader: green state, but the key is in the blocklist.

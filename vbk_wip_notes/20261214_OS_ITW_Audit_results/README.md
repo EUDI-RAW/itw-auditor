@@ -12,7 +12,7 @@
 - ⚠️ **needs an m2m allowlist:** yellow state with a key that is not in any allowlist today
 - ⛔ **key in the blocklist:** public AOSP or manufacturer test key
 - — device not supported by the OS
-.
+
 | Device | Codename | CalyxOS | /e/OS | GrapheneOS | iodéOS | VollaOS |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | Google Pixel 3 | `blueline` | — | — | — | ⚠️ | — |
@@ -61,7 +61,7 @@
 - ⚠️ **needs an m2m allowlist:** yellow state with a key that is not in any allowlist today;
 - ⛔ **key in the blocklist:** public AOSP or manufacturer test key;
 - — device not supported by the OS.
-.
+
 | Device | Codename | CalyxOS | /e/OS | GrapheneOS | iodéOS | VollaOS |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | Fairphone 3/3+ | `FP3` | — |        ⛔ [3][4] | — |        ⛔ [3][4] | — |
