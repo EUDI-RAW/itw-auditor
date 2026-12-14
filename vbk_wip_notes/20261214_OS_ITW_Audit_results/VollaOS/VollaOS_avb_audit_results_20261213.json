@@ -1,0 +1,446 @@
+[
+ {
+  "device": "Volla Phone Plinius",
+  "codename": "ansuz",
+  "version": "15.0",
+  "android": 15,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "Catena firmata con 4 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Patch vendor (2025-05-05) più vecchia di 9 mesi rispetto a quella di sistema (2026-02-01).",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "2fea70e01b5d3a324c502da8313c74892a47d94906c521b24cc49fe7ef7083ba",
+  "security_patch": {
+   "system": "2026-02-01",
+   "vendor": "2025-05-05"
+  },
+  "fingerprint": "volla/ansuz/ansuz:15/BP1A.250505.005/58-volla-15.0:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2",
+    "rollback_index": 1769904000,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af",
+    "rollback_index": 1769904000,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "init_boot.img",
+   "lk.img",
+   "preloader.img",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "VollaOS_avb_audit\\ansuz_15.0"
+ },
+ {
+  "device": "Volla Phone Quintus",
+  "codename": "algiz",
+  "version": "14.0",
+  "android": 14,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "Catena firmata con 4 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Patch vendor (2024-03-05) più vecchia di 8 mesi rispetto a quella di sistema (2024-11-01).",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "868aa90e3334b6776b53457ce2d5d08a76b08051ec000c07635c0a98e852ec22",
+  "security_patch": {
+   "system": "2024-11-01",
+   "vendor": "2024-03-05"
+  },
+  "fingerprint": "volla/algiz/algiz:14/AP2A.240905.003/19:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2",
+    "rollback_index": 1730419200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af",
+    "rollback_index": 1730419200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_k6877v1_64_k419.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img"
+  ],
+  "folder": "VollaOS_avb_audit\\algiz_14.0"
+ },
+ {
+  "device": "Volla Phone X23",
+  "codename": "vidofnir",
+  "version": "14.0",
+  "android": 14,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "Catena firmata con 4 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Patch vendor (2024-01-05) più vecchia di 12 mesi rispetto a quella di sistema (2025-01-01).",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "aae3b0a01a11d80bc5c3884b1f74bab035122f0d8847607714a9073b52ea4f56",
+  "security_patch": {
+   "system": "2025-01-01",
+   "vendor": "2024-01-05"
+  },
+  "fingerprint": "volla/vidofnir/vidofnir:14/AP2A.240905.003/43:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2",
+    "rollback_index": 1735689600,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af",
+    "rollback_index": 1735689600,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_k6789v1_64.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "VollaOS_avb_audit\\vidofnir_14.0"
+ },
+ {
+  "device": "Volla Tablet",
+  "codename": "mimir",
+  "version": "14.0",
+  "android": 14,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "Catena firmata con 4 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Patch vendor (2024-02-05) più vecchia di 10 mesi rispetto a quella di sistema (2024-12-01).",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "829215ef2636a5c275f147ff3bb7e4f87f2b0d89ccc174980ce6c8496fc190dd",
+  "security_patch": {
+   "system": "2024-12-01",
+   "vendor": "2024-02-05"
+  },
+  "fingerprint": "volla/mimir/mimir:14/AP2A.240905.003/37:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2",
+    "rollback_index": 1733011200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af",
+    "rollback_index": 1733011200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_tb8781p1_64.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "VollaOS_avb_audit\\mimir_14.0"
+ },
+ {
+  "device": "Volla Phone 22",
+  "codename": "mimameid",
+  "version": "12.1",
+  "android": 12,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "Catena firmata con 4 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Fingerprint con dev-keys: la piattaforma è firmata con chiavi di sviluppo/test.",
+   "Patch vendor (2023-05-05) più vecchia di 9 mesi rispetto a quella di sistema (2024-02-05).",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "d8b7ef0314c6f46faf7bcf1b895c72654eb21085ff8379ad5134ca496cb60662",
+  "security_patch": {
+   "system": "2024-02-05",
+   "vendor": "2023-05-05"
+  },
+  "fingerprint": "volla/lineage_mimameid/mimameid:12/SQ3A.220705.004/92:user/dev-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.2.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2",
+    "rollback_index": 1707091200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af",
+    "rollback_index": 1707091200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader.img",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img"
+  ],
+  "folder": "VollaOS_avb_audit\\mimameid_12.1"
+ },
+ {
+  "device": "Volla Phone X",
+  "codename": "yggdrasilx",
+  "version": "12.1",
+  "android": 12,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Nessuna vbmeta.img nel pacchetto: chiave e catena lette dalla vbmeta nel footer AVB di boot.img, che libavb usa come vbmeta principale quando la partizione vbmeta non esiste.",
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "La partizione chained vendor contiene la propria vbmeta, ma lo script non la estrae (dimensioni): catena e vbmeta digest non verificati per vendor.",
+   "La partizione chained system contiene la propria vbmeta, ma lo script non la estrae (dimensioni): catena e vbmeta digest non verificati per system.",
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Fingerprint con dev-keys: la piattaforma è firmata con chiavi di sviluppo/test.",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": null,
+  "security_patch": {},
+  "fingerprint": "volla/lineage_yggdrasilx/yggdrasilx:12/SQ3A.220705.004/90:user/dev-keys",
+  "chain": [
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.2.0"
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_k63v2_64_bsp.bin",
+   "recovery.img",
+   "tee.img"
+  ],
+  "folder": "VollaOS_avb_audit\\yggdrasilx_12.1"
+ },
+ {
+  "device": "Volla Phone",
+  "codename": "yggdrasil",
+  "version": "12.1",
+  "android": 12,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "La partizione chained vendor contiene la propria vbmeta, ma lo script non la estrae (dimensioni): catena e vbmeta digest non verificati per vendor.",
+   "La partizione chained system contiene la propria vbmeta, ma lo script non la estrae (dimensioni): catena e vbmeta digest non verificati per system.",
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Fingerprint con dev-keys: la piattaforma è firmata con chiavi di sviluppo/test.",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": null,
+  "security_patch": {},
+  "fingerprint": "volla/lineage_yggdrasil/yggdrasil:12/SQ3A.220705.004/45:user/dev-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.2.0"
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_k63v2_64_bsp.bin",
+   "recovery.img",
+   "tee.img",
+   "vbmeta.img"
+  ],
+  "folder": "VollaOS_avb_audit\\yggdrasil_12.1"
+ }
+]

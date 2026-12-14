@@ -1,0 +1,1049 @@
+[
+ {
+  "device": "Google Pixel 11 Pro Fold",
+  "codename": "yogi",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "a9c30aad5ed07dbc8b0b0d2acba0285c511bdc86830ab78d49334fcfd15ad43a",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "8d83199272422063a465b99b4016a61b96a8a51c",
+  "avb_bits": null,
+  "avb_key_type": "ML-DSA-65",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "8877cfb17da399ee73afbd2140455b1f17028ec59e370b3c8720e918a08bf742",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "MLDSA65",
+    "key": "a9c30aad5ed07dbc8b0b0d2acba0285c511bdc86830ab78d49334fcfd15ad43a",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-yogi-spacecraft-17.4-16778810.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\yogi_2026121000"
+ },
+ {
+  "device": "Google Pixel 11 Pro XL",
+  "codename": "kodiak",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "304c28314919ed32bf0aaccbe20b1c4ab88f5a46b3585ee09825946c8e74ef24",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "be1560279b9a3d912e6a6b4e9e8648574633fc1e",
+  "avb_bits": null,
+  "avb_key_type": "ML-DSA-65",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "e180eab0c157578d0282ccab8cd4a02ee7aea0348f8e5dc6d1e908568a4baffc",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "MLDSA65",
+    "key": "304c28314919ed32bf0aaccbe20b1c4ab88f5a46b3585ee09825946c8e74ef24",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-kodiak-spacecraft-17.4-16778810.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\kodiak_2026121000"
+ },
+ {
+  "device": "Google Pixel 11 Pro",
+  "codename": "grizzly",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "56593d128a1b547b22f325ac8c032cfc14defaaf60d27d5fcf002496a8e80d14",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "b651cceab9bd57a6fddad156b5d4baf7bcbed9e5",
+  "avb_bits": null,
+  "avb_key_type": "ML-DSA-65",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "c3a5d41fc0a413173c2f12d8a0f500cabc491348d3af8b76783d77df014d6015",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "MLDSA65",
+    "key": "56593d128a1b547b22f325ac8c032cfc14defaaf60d27d5fcf002496a8e80d14",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-grizzly-spacecraft-17.4-16778810.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\grizzly_2026121000"
+ },
+ {
+  "device": "Google Pixel 11",
+  "codename": "cubs",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "3d107a0d540a4bc50c2f20835138d00b7e9738ad29b09c95d9a26f18e8a8aeb1",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "22729babfb7329a1c1ccff60dbeda868e74490fd",
+  "avb_bits": null,
+  "avb_key_type": "ML-DSA-65",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "738f6f5d143a34cd146bfac36ef32dca0f3ea05a830338bf0f5c3c26e833edab",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "MLDSA65",
+    "key": "3d107a0d540a4bc50c2f20835138d00b7e9738ad29b09c95d9a26f18e8a8aeb1",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-cubs-spacecraft-17.4-16778810.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\cubs_2026121000"
+ },
+ {
+  "device": "Google Pixel 10a",
+  "codename": "stallion",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "d8f879d10419eddc9fcda6280718be763f6bf12299e1f72df3ea8ad8a8eb7f80",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "a9190b1a514207813e1896947e698aa97f0a4d43",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "a6a41630b88f759103afacea68101c5e190be695e7a39eb957a19f92a4d0f3ad",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B4/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "d8f879d10419eddc9fcda6280718be763f6bf12299e1f72df3ea8ad8a8eb7f80",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-stallion-stallion-17.0-16433847.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\stallion_2026121000"
+ },
+ {
+  "device": "Google Pixel 10 Pro Fold",
+  "codename": "rango",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "55a2d44103e56d5ec65496399c417987ba77730e6488fc60ba058d09fc3caee3",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "4609508678d7b626e07b979eb7df365c13cb2de2",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "f2762fc06a57375a4482e8513261c14abae922f0e359d983243e702431d7d3b1",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B3/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "55a2d44103e56d5ec65496399c417987ba77730e6488fc60ba058d09fc3caee3",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-rango-deepspace-17.4-16433848.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\rango_2026121000"
+ },
+ {
+  "device": "Google Pixel 10 Pro XL",
+  "codename": "mustang",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "141d7fc32af7958a416f2661b37cf6f27bfb376fb5ce616aeaa27a82c7a04f74",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "4aac3b9d6c7874039eaf8322a79b1c3df0dface5",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "af3272f69f7ecc40453789e6a4d0927570f236ee2f79fd7f01d65f2bab3822fb",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B3/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "141d7fc32af7958a416f2661b37cf6f27bfb376fb5ce616aeaa27a82c7a04f74",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-mustang-deepspace-17.4-16433848.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\mustang_2026121000"
+ },
+ {
+  "device": "Google Pixel 10 Pro",
+  "codename": "blazer",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "4e8ee8f717754052198ca6d2d3aaa232e2461b4293c0d6f297e519cc778de093",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "67ea719f47bbe884adf3b7c3338d26e06e810fce",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "2a931fb3876b6b8fa5643a30d3bcd67cb6aba7815f4793a10d1dbef342841106",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B3/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "4e8ee8f717754052198ca6d2d3aaa232e2461b4293c0d6f297e519cc778de093",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-blazer-deepspace-17.4-16433848.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\blazer_2026121000"
+ },
+ {
+  "device": "Google Pixel 10",
+  "codename": "frankel",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "3f7415ea26f5df5b14ea6d153256071a7a1af9ce7b0970b7311cc463c7ea02c7",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "b89849e01906bf1ce7ac9418ba2664a0f48b2407",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "224d188d54203254375a881dc5c47bd2359c3145632e47740c2f8035a58ac926",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B3/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "3f7415ea26f5df5b14ea6d153256071a7a1af9ce7b0970b7311cc463c7ea02c7",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-frankel-deepspace-17.4-16433848.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\frankel_2026121000"
+ },
+ {
+  "device": "Google Pixel 9a",
+  "codename": "tegu",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "0508de44ee00bfb49ece32c418af1896391abde0f05b64f41bc9a2dfb589445b",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "8c627a2bfdb9fa4d5e1ab88a8ba4bc88eb1ac111",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "c527b3e4c5b474d9923c19613dae124624308ff6e281f88012e8fb14b0733c0f",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "0508de44ee00bfb49ece32c418af1896391abde0f05b64f41bc9a2dfb589445b",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-tegu-tegu-17.0-16433847.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\tegu_2026121000"
+ },
+ {
+  "device": "Google Pixel 9 Pro Fold",
+  "codename": "comet",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "af4d2c6e62be0fec54f0271b9776ff061dd8392d9f51cf6ab1551d346679e24c",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "da986cf12c8520fed28e120f261fd7ed1585f3b4",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "c055f27d7a826a8b081450075b67dd839de6f9201c6b436d9c107a3d5f9abc52",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "af4d2c6e62be0fec54f0271b9776ff061dd8392d9f51cf6ab1551d346679e24c",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-comet-ripcurrentpro-17.0-16433847.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\comet_2026121000"
+ },
+ {
+  "device": "Google Pixel 9 Pro XL",
+  "codename": "komodo",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "55d3c2323db91bb91f20d38d015e85112d038f6b6b5738fe352c1a80dba57023",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "48738d41364ef2a0f3e1990a262bdbae16587b92",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "865baf28afa43353f9ef2bbf49fe0dd142f589c75d468e574d15b9de0a6bcd8e",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "55d3c2323db91bb91f20d38d015e85112d038f6b6b5738fe352c1a80dba57023",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-komodo-ripcurrentpro-17.0-16433847.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\komodo_2026121000"
+ },
+ {
+  "device": "Google Pixel 9 Pro",
+  "codename": "caiman",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "f729cab861da1b83fdfab402fc9480758f2ae78ee0b61c1f2137dd1ab7076e86",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "6b887ed7961eff9377a7655c65d8b20ec4f42237",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "4a8e83cabc406b7c6e29df10cc875a7fd03bc64f9bd7d37a71f8961bd9176b24",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "f729cab861da1b83fdfab402fc9480758f2ae78ee0b61c1f2137dd1ab7076e86",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-caiman-ripcurrentpro-17.0-16433847.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\caiman_2026121000"
+ },
+ {
+  "device": "Google Pixel 9",
+  "codename": "tokay",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "9e6a8f3e0d761a780179f93acd5721ba1ab7c8c537c7761073c0a754b0e932de",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "52c64c84079f7bc6315fbf5033be525c038307a4",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "21525b3fe6a1973ad7055d72c8418c5fc893854b9d9b076355ca641ecba7c169",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9e6a8f3e0d761a780179f93acd5721ba1ab7c8c537c7761073c0a754b0e932de",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-tokay-ripcurrentpro-17.0-16433847.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\tokay_2026121000"
+ },
+ {
+  "device": "Google Pixel 8a",
+  "codename": "akita",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "096b8bd6d44527a24ac1564b308839f67e78202185cbff9cfdcb10e63250bc5e",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "7d99870693ab0b1143ec5c6c479f012e6b1ac3c6",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "61d253bc2c7cdecc0efe7f01980db993cd56b9f7bd0a7a35865fd05c05376a09",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "096b8bd6d44527a24ac1564b308839f67e78202185cbff9cfdcb10e63250bc5e",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-akita-akita-17.0-16433839.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\akita_2026121000"
+ },
+ {
+  "device": "Google Pixel 8 Pro",
+  "codename": "husky",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "896db2d09d84e1d6bb747002b8a114950b946e5825772a9d48ba7eb01d118c1c",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "9717701ef4de23b0feab5e425f0a41d9b3cc4197",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "7063d6754c518a90c830fd63f51f602df7cee3ad145a8802adab4143cbe6de9b",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "896db2d09d84e1d6bb747002b8a114950b946e5825772a9d48ba7eb01d118c1c",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-husky-ripcurrent-17.0-16433839.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\husky_2026121000"
+ },
+ {
+  "device": "Google Pixel 8",
+  "codename": "shiba",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "cd7479653aa88208f9f03034810ef9b7b0af8a9d41e2000e458ac403a2acb233",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "c10299193a32e074feded659a17786a1a3bc4b69",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "653841bc82ae6cc474ec110f2844abcdea3b7bd96ccd91877dbfe7be3f2209f0",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "cd7479653aa88208f9f03034810ef9b7b0af8a9d41e2000e458ac403a2acb233",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-shiba-ripcurrent-17.0-16433839.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\shiba_2026121000"
+ },
+ {
+  "device": "Google Pixel Fold",
+  "codename": "felix",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "ee0c9dfef6f55a878538b0dbf7e78e3bc3f1a13c8c44839b095fe26dd5fe2842",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "d39c00c5bc61eefc4f4b7663af306cec9df24275",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "90042605a8ef9f35a6d0ec9de71aeb74404d5c1e1e50c51b2ba594c07b316b4d",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ee0c9dfef6f55a878538b0dbf7e78e3bc3f1a13c8c44839b095fe26dd5fe2842",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-felix-felix-17.0-16466937.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\felix_2026121000"
+ },
+ {
+  "device": "Google Pixel Tablet",
+  "codename": "tangorpro",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "94df136e6c6aa08dc26580af46f36419b5f9baf46039db076f5295b91aaff230",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "27f5e5d39922a60186f2d690c4053355892cf12b",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "5ac55689481dc64ee20e709e0c054b0c2daf688260287bc2e93394b4f55872aa",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "94df136e6c6aa08dc26580af46f36419b5f9baf46039db076f5295b91aaff230",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-tangorpro-tangorpro-17.0-16466937.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\tangorpro_2026121000"
+ },
+ {
+  "device": "Google Pixel 7a",
+  "codename": "lynx",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "508d75dea10c5cbc3e7632260fc0b59f6055a8a49dd84e693b6d8899edbb01e4",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "50543fa2a646115d20dc73445c48c196ec981126",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "a252f4b67881edd2705e479ae147159dbb49666d95c99c3fba31cba41e6408f2",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "508d75dea10c5cbc3e7632260fc0b59f6055a8a49dd84e693b6d8899edbb01e4",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-lynx-lynx-17.0-16466937.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\lynx_2026121000"
+ },
+ {
+  "device": "Google Pixel 7 Pro",
+  "codename": "cheetah",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "bc1c0dd95664604382bb888412026422742eb333071ea0b2d19036217d49182f",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "ab8e8f6db3bf60dce6dabde2930f3b10305901d8",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "84652deb86e1d3fee0892a1d6896ab48c316a8fe75a2497ed35a63df41935fea",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "bc1c0dd95664604382bb888412026422742eb333071ea0b2d19036217d49182f",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-cheetah-cloudripper-17.0-16466937.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\cheetah_2026121000"
+ },
+ {
+  "device": "Google Pixel 7",
+  "codename": "panther",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "3efe5392be3ac38afb894d13de639e521675e62571a8a9b3ef9fc8c44fd17fa1",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "51a9adc52dfd5e0cfb3b521cc91f0f906eb7c410",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "a22942504ffd08d6cec5e810deae5677b8f3ad9e88907e7c3d3334d2e0477bae",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "3efe5392be3ac38afb894d13de639e521675e62571a8a9b3ef9fc8c44fd17fa1",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-panther-cloudripper-17.0-16466937.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\panther_2026121000"
+ },
+ {
+  "device": "Google Pixel 6a",
+  "codename": "bluejay",
+  "version": "2026121000",
+  "android": 17,
+  "avb": "08c860350a9600692d10c8512f7b8e80707757468e8fbfeea2a870c0a83d6031",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "4af7d6bd4c230faf91dd6bb20bf436f6e79ec38e",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "315ae8abc24c6ad37f24bcc916595213f23d9cbb5a46efb1cfbc5ef1cdedd707",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP4A.261205.008.B2/2026121000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "08c860350a9600692d10c8512f7b8e80707757468e8fbfeea2a870c0a83d6031",
+    "rollback_index": 1796428800,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-bluejay-bluejay-17.0-16466738.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\bluejay_2026121000"
+ },
+ {
+  "device": "Google Pixel 6 Pro",
+  "codename": "raven",
+  "version": "2026113000",
+  "android": 17,
+  "avb": "439b76524d94c40652ce1bf0d8243773c634d2f99ba3160d8d02aa5e29ff925c",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "6be3360394155b4189d69965a74e1da2f87a45b8",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "faacd626354b7652d6070a58b2be6e95d07b6f2ba692359cefaae90827fc9c37",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-11-01",
+   "boot": "2026-11-01"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP3A.261005.002.A1/2026113000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "439b76524d94c40652ce1bf0d8243773c634d2f99ba3160d8d02aa5e29ff925c",
+    "rollback_index": 1793491200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-raven-slider-17.0-15681480.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\raven_2026113000"
+ },
+ {
+  "device": "Google Pixel 6",
+  "codename": "oriole",
+  "version": "2026113000",
+  "android": 17,
+  "avb": "f0a890375d1405e62ebfd87e8d3f475f948ef031bbf9ddd516d5f600a23677e8",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "86d764399b9dbf82ce295a36da52faf0bf7e9db7",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_pkmd.bin) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "6ea076b62e75264920fd8518920d3e35f7cf671cfe1c32885d5a1ceb468b43f3",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-11-01",
+   "boot": "2026-11-01"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP3A.261005.002.A1/2026113000:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "f0a890375d1405e62ebfd87e8d3f475f948ef031bbf9ddd516d5f600a23677e8",
+    "rollback_index": 1793491200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   }
+  ],
+  "files": [
+   "avb_pkmd.bin",
+   "boot.img",
+   "bootloader-oriole-slider-17.0-15681480.img",
+   "vbmeta.img",
+   "vendor_boot.img"
+  ],
+  "folder": "GrapheneOS_avb_audit\\oriole_2026113000"
+ }
+]

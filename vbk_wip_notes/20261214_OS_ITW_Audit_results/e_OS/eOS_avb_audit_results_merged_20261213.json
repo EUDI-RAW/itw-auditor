@@ -1,0 +1,944 @@
+[
+ {
+  "device": "Fairphone 3/3+",
+  "codename": "FP3",
+  "version": "4.5.1",
+  "android": 15,
+  "avb": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa4096.pem: la sua chiave privata è pubblica.",
+   "Flags della vbmeta = 1: verifica o hashtree disabilitati.",
+   "La partizione chained system contiene la propria vbmeta, ma lo script non la estrae (dimensioni): catena e vbmeta digest non verificati per system.",
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Nel file aboot.img compaiono stringhe da certificato di prova: General Use Test Key (for testing only); QPSA F4 TEST CA. Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare.",
+   "Nel file lksecapp.img compaiono stringhe da certificato di prova: General Use Test Key (for testing only); Generated Test Root CA. Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare.",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "2597c218aae470a130f61162feaae70afd97f011",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (aboot.img)",
+  "platform": "Qualcomm",
+  "verified_boot_hash": null,
+  "security_patch": {
+   "vendor": "2026-04-05"
+  },
+  "fingerprint": "Fairphone/lineage_FP3/FP3:15/BP1A.250505.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   }
+  ],
+  "files": [
+   "aboot.img",
+   "boot.img",
+   "lksecapp.img",
+   "vbmeta.img"
+  ],
+  "folder": "eOS_avb_audit/FP3_4.5.1"
+ },
+ {
+  "device": "Fairphone 4",
+  "codename": "FP4",
+  "version": "4.5.1",
+  "android": 16,
+  "avb": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa4096.pem: la sua chiave privata è pubblica.",
+   "La partizione chained vbmeta_system è firmata con una chiave di test pubblica (external/avb/test/data/testkey_rsa2048.pem).",
+   "Catena firmata con 2 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "2597c218aae470a130f61162feaae70afd97f011",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (abl.img)",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "46428a660ef5a11ab552cc38067860a6166f54d56727492974e8094b1a4fef53",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-08-05",
+   "boot": "2026-08-05"
+  },
+  "fingerprint": "Fairphone/lineage_FP4/FP4:16/BP2A.250805.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 1793836800,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "recovery.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "eOS_avb_audit\\FP4_4.5.1"
+ },
+ {
+  "device": "Fairphone 5",
+  "codename": "FP5",
+  "version": "4.5.1",
+  "android": 15,
+  "avb": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+  "verifiedbootstate": "green",
+  "notice": [],
+  "avb_sha1": "218ab5fb495613e6b62498bf2eb86078bc3cf6b9",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (abl.img)",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "7f95f95dd3e90fb6282415390ce095ea412c1928ff9a6e688fda56cfe17239d4",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-09-05",
+   "boot": "2026-09-05"
+  },
+  "fingerprint": "Fairphone/lineage_FP5/FP5:15/BP1A.250505.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 1793836800,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "eOS_avb_audit\\FP5_4.5.1"
+ },
+ {
+  "device": "The Fairphone (Gen. 6/Gen. 6+)",
+  "codename": "FP6",
+  "version": "4.5.1",
+  "android": 16,
+  "avb": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+  "verifiedbootstate": "green",
+  "notice": [],
+  "avb_sha1": "218ab5fb495613e6b62498bf2eb86078bc3cf6b9",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (abl.img)",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "8a8eaa3480942a75aa863d566bd25993e882741aebc58b0dcfaf2587face9683",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-10-05"
+  },
+  "fingerprint": "Fairphone/FP6/FP6:16/FP6.QREL.16.115.0/WS1R:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 1793836800,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 1793836800,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "recovery",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 1,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 1793836800,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "init_boot.img",
+   "recovery.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img",
+   "xbl_ramdump.img"
+  ],
+  "folder": "eOS_avb_audit\\FP6_4.5.1"
+ },
+ {
+  "device": "Gigaset GS6 / GS6 PRO",
+  "codename": "GS6_Venus",
+  "version": "4.5.1",
+  "android": 16,
+  "avb": "c31e6ae2f6860a3f73e0b7451790d1b9d53a6560ba5ae9e258fbed58b39691d7",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie."
+  ],
+  "avb_sha1": "353cb7890270f4bea3140ae921dbe50a7b2fc8ef",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "9c5661ceb60361175c24645ac479cfb7ff642f52e39b8786d5dc1c6e6d843771",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-05-05"
+  },
+  "fingerprint": "Gigaset/GS6_Venus_EEA/GS6_Venus:15/AP3A.240905.015.A2/1780974702:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "c31e6ae2f6860a3f73e0b7451790d1b9d53a6560ba5ae9e258fbed58b39691d7",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "c31e6ae2f6860a3f73e0b7451790d1b9d53a6560ba5ae9e258fbed58b39691d7",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "c31e6ae2f6860a3f73e0b7451790d1b9d53a6560ba5ae9e258fbed58b39691d7",
+    "rollback_index": 0,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "c31e6ae2f6860a3f73e0b7451790d1b9d53a6560ba5ae9e258fbed58b39691d7",
+    "rollback_index": 0,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "init_boot.img",
+   "lk.img",
+   "preloader_raw.img",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "eOS_avb_audit\\GS6_Venus_4.5.1"
+ },
+ {
+  "device": "Google Pixel 7",
+  "codename": "panther",
+  "version": "4.5.1",
+  "android": 15,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "Patch vendor (2025-05-05) più vecchia di 18 mesi rispetto a quella di sistema (2026-11-01).",
+   "Pixel senza avb_custom_key nel pacchetto: per ribloccare il bootloader la chiave va estratta dalla vbmeta e caricata a mano (fastboot flash avb_custom_key); altrimenti il bootloader resta sbloccato (stato orange)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "bootloader Google: accetta come verde solo le chiavi Google, le altre vanno caricate come avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "9e5fd34b3b7afd7653a68b551f62363467cf192521cadc7f3851399ea702beb0",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2025-05-05",
+   "boot": "2025-05-05"
+  },
+  "fingerprint": "google/lineage_panther/panther:15/BP1A.250505.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "eOS_avb_audit\\panther_4.5.1"
+ },
+ {
+  "device": "Google Pixel 8",
+  "codename": "shiba",
+  "version": "4.5.1",
+  "android": 15,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "Pixel senza avb_custom_key nel pacchetto: per ribloccare il bootloader la chiave va estratta dalla vbmeta e caricata a mano (fastboot flash avb_custom_key); altrimenti il bootloader resta sbloccato (stato orange)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "bootloader Google: accetta come verde solo le chiavi Google, le altre vanno caricate come avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "d95c04aee314ec1d2b5d429c09f9b2d99cc40882d743f0ed07a603f6168285cd",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-11-01",
+   "boot": "2026-11-01"
+  },
+  "fingerprint": "google/lineage_shiba/shiba:15/BP1A.250505.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "eOS_avb_audit\\shiba_4.5.1"
+ },
+ {
+  "device": "Google Pixel Tablet",
+  "codename": "tangorpro",
+  "version": "4.5.1",
+  "android": 14,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "Patch vendor (2024-09-05) più vecchia di 26 mesi rispetto a quella di sistema (2026-11-01).",
+   "Pixel senza avb_custom_key nel pacchetto: per ribloccare il bootloader la chiave va estratta dalla vbmeta e caricata a mano (fastboot flash avb_custom_key); altrimenti il bootloader resta sbloccato (stato orange)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "bootloader Google: accetta come verde solo le chiavi Google, le altre vanno caricate come avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "be4055e197f64ceb127d7dc6b3ecc7bd5684ee34b74d5d69e9d47a4e54b6b3d4",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2024-09-05",
+   "boot": "2024-09-05"
+  },
+  "fingerprint": "google/tangorpro/tangorpro:14/AP2A.240905.003/12231197:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 1793491200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "eOS_avb_audit\\tangorpro_4.5.1"
+ },
+ {
+  "device": "Murena One",
+  "codename": "one",
+  "version": "4.5.1",
+  "android": 15,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Patch vendor (2022-06-05) più vecchia di 53 mesi rispetto a quella di sistema (2026-11-01)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "564e81396fb37fb20af27a7d8d9e9f9e4a885b8b1a00c8c9150c623de1cefdd2",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2022-06-05"
+  },
+  "fingerprint": "Murena/lineage_one/one:15/BP1A.250505.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_g1970upt_v2_gk_p60c_oj_r.bin",
+   "preloader_ufs.img",
+   "recovery.img",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img"
+  ],
+  "folder": "eOS_avb_audit\\one_4.5.1"
+ },
+ {
+  "device": "Murena Two",
+  "codename": "two",
+  "version": "4.5.1",
+  "android": 15,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Patch vendor (2022-06-05) più vecchia di 53 mesi rispetto a quella di sistema (2026-11-01)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "dcdc679f90985e6bb262f1a6cbb807ba46b4f2f8018d78f0f34e1e569bffa872",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2022-06-05"
+  },
+  "fingerprint": "Murena/lineage_two/two:15/BP1A.250505.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader_k71v1_64_bsp.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img"
+  ],
+  "folder": "eOS_avb_audit\\two_4.5.1"
+ },
+ {
+  "device": "SHIFTphone 8",
+  "codename": "otter",
+  "version": "4.5.1",
+  "android": 14,
+  "avb": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Nel file abl.img compaiono stringhe da certificato di prova: General Use Test Key (for testing 13 only). Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare.",
+   "Nel file xbl.img compaiono stringhe da certificato di prova: General Use Test Key (for testing 13 only). Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare.",
+   "Nel file xbl_config.img compaiono stringhe da certificato di prova: General Use Test Key (for testing 13 only). Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare."
+  ],
+  "avb_sha1": "218ab5fb495613e6b62498bf2eb86078bc3cf6b9",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (abl.img)",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "8089a6a7938eba0c818b836ca6e453ea2b1dbc9b120ae75c7a0ef3574a0b7541",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-08-05",
+   "boot": "2026-08-05"
+  },
+  "fingerprint": "SHIFT/otter/otter:14/SOS.6.7.20260712/20260712:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9ba0f20d964e0c638028acdac09a7f4675f12f295861512ef88d9b11a3f45094",
+    "rollback_index": 1793836800,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "eOS_avb_audit\\otter_4.5.1"
+ },
+ {
+  "device": "Teracube 2e (2021)",
+  "codename": "emerald",
+  "version": "4.5.1",
+  "android": 16,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Patch vendor (2026-03-05) più vecchia di 8 mesi rispetto a quella di sistema (2026-11-01)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "81b16798230059e4c1de19ac2ac1022cb06e20ebd36e9559f6fb7c06b63a56e9",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-03-05"
+  },
+  "fingerprint": "Teracube/lineage_emerald/emerald:16/BP2A.250805.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader.img",
+   "preloader_emerald.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img"
+  ],
+  "folder": "eOS_avb_audit\\emerald_4.5.1"
+ },
+ {
+  "device": "Teracube 2s (2025)",
+  "codename": "sapphire",
+  "version": "4.5.1",
+  "android": 16,
+  "avb": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Patch vendor (2026-03-05) più vecchia di 8 mesi rispetto a quella di sistema (2026-11-01)."
+  ],
+  "avb_sha1": "bc9e932df0a601bb5503bf1a6478e9b80dfae0f3",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "ac6f910455e8ffe3bb976ed1a8037d638b0a8669bc894af31169cf9e2e449b38",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-03-05"
+  },
+  "fingerprint": "Teracube/lineage_sapphire/sapphire:16/BP2A.250805.005/eng.root:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175",
+    "rollback_index": 0,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader.img",
+   "preloader_sapphire.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img"
+  ],
+  "folder": "eOS_avb_audit\\sapphire_4.5.1"
+ },
+ {
+  "device": "Volla Tablet",
+  "codename": "mimir",
+  "version": "4.5.1",
+  "android": 14,
+  "avb": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+  "verifiedbootstate": "green",
+  "notice": [
+   "La vbmeta principale è firmata con la chiave di test pubblica di AOSP external/avb/test/data/testkey_rsa2048.pem: la sua chiave privata è pubblica.",
+   "Catena firmata con 4 chiavi diverse; solo quella della vbmeta principale è attestata.",
+   "Rollback index 0 su tutte le vbmeta: nessuna protezione dal ritorno a build più vecchie.",
+   "Patch vendor (2024-02-05) più vecchia di 33 mesi rispetto a quella di sistema (2026-11-01).",
+   "Stato verde con una chiave di test: la garanzia di verified boot è nulla (chiunque può firmare un sistema accettato come verde)."
+  ],
+  "avb_sha1": "cdbb77177f731920bbe0a0f94f84d9038ae0617d",
+  "avb_bits": 2048,
+  "avb_key_type": "RSA-2048",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (lk.img)",
+  "platform": "MediaTek",
+  "verified_boot_hash": "52684487fd0e29bc2229bc849b9880db3805a10187c3c89b24851e804d2c566c",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2024-02-05"
+  },
+  "fingerprint": "volla/mimir/mimir:14/AP2A.240905.003/60:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA2048",
+    "key": "22de3994532196f61c039e90260d78a93a4c57362c7e789be928036e80b77c8c",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.3.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA2048",
+    "key": "75521791cbf8e91b4ab790ea29c551776092e9ed76d9b5722d590fb493d3db1d",
+    "rollback_index": 0,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA2048",
+    "key": "8ed2308034351c3d1f527e5d099f3f779cbb96d930d379a795aacb5a694347a2",
+    "rollback_index": 0,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA2048",
+    "key": "2e3ed2168550331b634a7546c4a8b2bfff8c5902bbf72864553fb46fd617c0af",
+    "rollback_index": 0,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "boot.img",
+   "lk.img",
+   "preloader.img",
+   "preloader_tb8781p1_64.bin",
+   "tee.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "eOS_avb_audit\\mimir_4.5.1"
+ }
+]

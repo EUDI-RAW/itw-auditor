@@ -1,0 +1,202 @@
+[
+ {
+  "device": "The Fairphone (Gen. 6 and Gen. 6+)",
+  "codename": "FP6",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/FP6/17/FP6-factory-260800620.zip",
+  "sha256": "07b87704ef8b1857e48661b3358c3969969e101e24e660ce165d819d351fd110",
+  "avb": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744"
+ },
+ {
+  "device": "Fairphone 5",
+  "codename": "FP5",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/FP5/17/FP5-factory-260800620.zip",
+  "sha256": "9d07b9dee853bb7273ad368b80faebba4cf8935f3cffd4462980555e8c083128",
+  "avb": "ac125959f746cedccdd0c9737e6d57503c5648191237a2e395db3e3433f930b5"
+ },
+ {
+  "device": "Fairphone 4",
+  "codename": "FP4",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/FP4/17/FP4-factory-260800620.zip",
+  "sha256": "1976c3d3fe09e7798517b8689813b5603bb84297902264c90710cf3cb25276fe",
+  "avb": "be58b05164dc19f6c2bc860f0334153d2a989949b4ea42cdb66792d2f626ab9e"
+ },
+ {
+  "device": "Google Pixel 10a",
+  "codename": "stallion",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/stallion/17/stallion-factory-260800620.zip",
+  "sha256": "d27423f22e85b7c9bb0d2595fabc96351bbff60dc3932c1b095f3e447c76eb5d",
+  "avb": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266"
+ },
+ {
+  "device": "Google Pixel 9a",
+  "codename": "tegu",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/tegu/17/tegu-factory-260800620.zip",
+  "sha256": "01af5d90ecf3e623999814dce45f6b1145a4c4e1bdbd8aba42251ebed7702404",
+  "avb": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b"
+ },
+ {
+  "device": "Google Pixel 9 Pro Fold",
+  "codename": "comet",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/comet/17/comet-factory-260800620.zip",
+  "sha256": "7f761d1e8a9eb682c2f07ad0217b6a2da877a435849f470fe8a42e5147f16733",
+  "avb": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c"
+ },
+ {
+  "device": "Google Pixel 9 Pro XL",
+  "codename": "komodo",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/komodo/17/komodo-factory-260800620.zip",
+  "sha256": "ae101fef0ab174f41500fc5aab6cddad2f64d5927faf2315ea2e1206487016fd",
+  "avb": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5"
+ },
+ {
+  "device": "Google Pixel 9 Pro",
+  "codename": "caiman",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/caiman/17/caiman-factory-260800620.zip",
+  "sha256": "f1a5520906bb23cf4180fc920ebb4fae5592fe0df0d9513a8a8d45ba608cb6b0",
+  "avb": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca"
+ },
+ {
+  "device": "Google Pixel 9",
+  "codename": "tokay",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/tokay/17/tokay-factory-260800620.zip",
+  "sha256": "7c284782bed1f50540e54b9ea9e0cfa5fd7a829842d892feac34dcbed6a41164",
+  "avb": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11"
+ },
+ {
+  "device": "Google Pixel 8a",
+  "codename": "akita",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/akita/17/akita-factory-260800620.zip",
+  "sha256": "e961c0e3209e7517893e14a280649b3d7b6b8ead04990cef2ceaf121d9a2f20c",
+  "avb": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582"
+ },
+ {
+  "device": "Google Pixel 8 Pro",
+  "codename": "husky",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/husky/17/husky-factory-260800620.zip",
+  "sha256": "2594cab7b8baafa49a8d95ae714f9678cad9aaad2330c5d4995a9857acb48a42",
+  "avb": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0"
+ },
+ {
+  "device": "Google Pixel 8",
+  "codename": "shiba",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/shiba/17/shiba-factory-260800620.zip",
+  "sha256": "e27b42d230ded8d02d491862302dc484caf5e04441b79094c10135092b48b46d",
+  "avb": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1"
+ },
+ {
+  "device": "Google Pixel Fold",
+  "codename": "felix",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/felix/17/felix-factory-260800620.zip",
+  "sha256": "e7532259582da70725e1309fafdd6ccd1cfa1a5dacf0e187cb2524de759dabc3",
+  "avb": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8"
+ },
+ {
+  "device": "Google Pixel Tablet",
+  "codename": "tangorpro",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800620.zip",
+  "sha256": "76d3bf090720cbf830f8db0269983cb3b4e342b94080011f1ac23d7c6eb6d171",
+  "avb": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4"
+ },
+ {
+  "device": "Google Pixel 7a",
+  "codename": "lynx",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/lynx/17/lynx-factory-260800620.zip",
+  "sha256": "f1da18013f1d9d531fdf2cd65f7c3ab18aa207eff86037f12f0926c767f78042",
+  "avb": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c"
+ },
+ {
+  "device": "Google Pixel 7 Pro",
+  "codename": "cheetah",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800620.zip",
+  "sha256": "4327e36528051be096a822b9306e6c47ea037df8d76e2660acb4d8a42268855d",
+  "avb": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418"
+ },
+ {
+  "device": "Google Pixel 7",
+  "codename": "panther",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/panther/17/panther-factory-260800620.zip",
+  "sha256": "eeb80889801de64683564905dfcf208009e6761b88461f461f1829dc6cb81746",
+  "avb": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b"
+ },
+ {
+  "device": "Google Pixel 6a",
+  "codename": "bluejay",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800620.zip",
+  "sha256": "3c45ce124897f1d6488ceb55cbea971882e37982fac64b5873f74680e5c1188e",
+  "avb": "62eccb5c72df58d09ecd63caf1ef6bbf39ad394ea2df9bb6f7885fd3a5860416"
+ },
+ {
+  "device": "Google Pixel 6 Pro",
+  "codename": "raven",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/raven/17/raven-factory-260800620.zip",
+  "sha256": "a0620d585cf114e4513174ad2556cd81e1ecb6e7bf300250c148964165e1b6db",
+  "avb": "b8acaea1e8b8b992de333f63c622e4541a0ff4d753b9513d9e6cdcf7e734e9b8"
+ },
+ {
+  "device": "Google Pixel 6",
+  "codename": "oriole",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/oriole/17/oriole-factory-260800620.zip",
+  "sha256": "3faba9e02d351ce277a9156c1082f5444153bc6bcb4771055d897166d67f3071",
+  "avb": "1e855dfea9d3faf45275e9018800cef7efe48188999b046ca7b7c9d4dd1984bd"
+ }
+]
