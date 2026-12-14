@@ -6,7 +6,7 @@
 - /e/OS uses **three keys of its own**, each shared by several devices, and an **AOSP test key** on three models.
 - **The Fairphone 3 and Fairphone 4 are green with the public test key `testkey_rsa4096`:** their bootloaders (the FP3 `aboot`, the FP4 ABL) hold it as a trusted key. On the FP3 the vbmeta also turns the hashtree off.
 - Fairphone 5 and 6, SHIFTphone 8, Gigaset GS6, Murena One and Two, and Teracube 2e and 2s are green with an /e/OS key compiled into the bootloader.
-- The Pixel packages don't include the key to be loaded as `avb_custom_key`.
+- The Pixel packages don't include the key to be loaded as `avb_custom_key`: /e/OS publishes it separately (`pkmd_pixel.bin`), and it is the same `bf7cb6d5…` key as on the MediaTek devices. Once relocked, they are yellow.
 
 ---
 
@@ -85,7 +85,19 @@ All signatures are valid and all chained keys match the ones pinned by the top-l
 - **Key:** the same as the MediaTek devices, `bf7cb6d5…`, RSA-2048. Rollback index 2026-11-01.
 - **State:** the package contains neither the Google bootloader nor the key to be loaded as `avb_custom_key`. The Google bootloader only treats Google keys as green, so:
   - **with the bootloader unlocked** the state is orange;
-  - **to relock it**, the key must be extracted from the vbmeta (`avbtool extract_public_key`) and loaded with `fastboot flash avb_custom_key`; the state is then yellow.
+  - **to relock it**, the /e/OS install instructions say to download the key from `https://images.ecloud.global/stable/pkmd_pixel.bin` and load it with `fastboot flash avb_custom_key`; the state is then yellow.
+- **Official instructions** ("Locking the bootloader" section, read on 14 December 2026), identical for the three models:
+  - `https://doc.e.foundation/devices/panther/install/#locking-the-bootloader`
+  - `https://doc.e.foundation/devices/shiba/install/#locking-the-bootloader`
+  - `https://doc.e.foundation/devices/tangorpro/install/#locking-the-bootloader`
+
+  The procedure is: download `pkmd_pixel.bin`, then `fastboot erase avb_custom_key`, `fastboot flash avb_custom_key pkmd_pixel.bin` and `fastboot flashing lock`. The pages warn that the bootloader can only be relocked with official builds, not with community builds.
+- **`pkmd_pixel.bin` (checked on 14 December 2026):**
+  - 520 bytes, `Last-Modified` 9 October 2024;
+  - RSA-2048 AVB blob, SHA-256 `bf7cb6d5ea5327cba4ad35a5ae709131cfad52b318319c90e07a6e3be4dcb175`, SHA-1 `bc9e932d…`.
+
+  **It matches the vbmeta key of the three Pixels.** It is a single file for all Pixels, because the key is the same on every model: also on the Murena One and Two and the Teracube 2e and 2s, where however it is compiled into the bootloader and the state is green.
+- **Script:** `avb_firmware_audit.py` now has a table of `avb_custom_key` keys published outside the package, with this URL. For the /e/OS Pixels the notice says where to download the key, instead of saying to extract it by hand.
 
   The first run reported "unknown" because the script only recognised a Pixel from an FBPK bootloader in the package. It now also recognises it from the device name: the second run gives `yellow`, with the relocking notice.
 - **Pixel Tablet:** the package contains `vbmeta_vendor.img`, but the top-level vbmeta does not delegate to it as a chained partition, unlike the Pixel 7 and 8.
