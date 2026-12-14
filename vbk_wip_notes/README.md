@@ -73,19 +73,19 @@
 | Motorola moto g32 | `devon` | — | — | — | ⚠️ | — |
 | Motorola moto g42 | `hawao` | — | — | — | ⚠️ | — |
 | Motorola moto g52 | `rhode` | — | — | — | ⚠️ | — |
-| Murena One | `one` | — | ✅ | — | — | — |
-| Murena Two | `two` | — | ✅ | — | — | — |
+| Murena One | `one` | — |     ✅ [6] | — | — | — |
+| Murena Two | `two` | — |     ✅ [6] | — | — | — |
 | SHIFT6mq | `axolotl` | — | — | — | ⚠️ | — |
 | SHIFTphone 8 | `otter` | — | ✅ | — | ⚠️ | — |
-| Teracube 2e (2021) | `emerald` | — | ✅ | — | — | — |
-| Teracube 2s (2025) | `sapphire` | — | ✅ | — | — | — |
-| Volla Phone | `yggdrasil` | — | — | — | — |     ⛔ [6] |
-| Volla Phone 22 | `mimameid` | — | — | — | — |     ⛔ [6] |
-| Volla Phone Plinius | `ansuz` | — | — | — |     ⛔ [6] |     ⛔ [6] |
-| Volla Phone Quintus | `algiz` | — | — | — | — |     ⛔ [6] |
-| Volla Phone X | `yggdrasilx` | — | — | — | — |     ⛔ [6] |
-| Volla Phone X23 | `vidofnir` | — | — | — | — |     ⛔ [6] |
-| Volla Tablet | `mimir` | — |     ⛔ [6] | — | — |     ⛔ [6] |
+| Teracube 2e (2021) | `emerald` | — |     ✅ [6] | — | — | — |
+| Teracube 2s (2025) | `sapphire` | — |     ✅ [6] | — | — | — |
+| Volla Phone | `yggdrasil` | — | — | — | — |     ⛔ [7] |
+| Volla Phone 22 | `mimameid` | — | — | — | — |     ⛔ [7] |
+| Volla Phone Plinius | `ansuz` | — | — | — |     ⛔ [7] |     ⛔ [7] |
+| Volla Phone Quintus | `algiz` | — | — | — | — |     ⛔ [7] |
+| Volla Phone X | `yggdrasilx` | — | — | — | — |     ⛔ [7] |
+| Volla Phone X23 | `vidofnir` | — | — | — | — |     ⛔ [7] |
+| Volla Tablet | `mimir` | — |     ⛔ [7] | — | — |     ⛔ [7] |
 | **Total** ✅ / ⚠️ / ⛔ | | 0 / 3 / 0 | 8 / 0 / 3 | 0 / 0 / 0 | 0 / 8 / 2 | 0 / 0 / 7 |
 .
 > **Notes:**
@@ -96,4 +96,6 @@
 > 
 > - **[5]** Green state confirmed by a real attestation (ITW ATT Auditor).
 > 
-> - **[6]** AOSP test key `testkey_rsa2048` trusted by the manufacturer's bootloader: green state, but the key is in the blocklist.
+> - **[6]** OK sub judice: the same /e/OS AVB key (bf7cb6d5…) is used on the Murena One, Murena Two, Teracube 2e, Teracube 2s and on the 3 Google Pixels supported by /e/OS (Pixel 7, Pixel 8, Pixel Tablet, which still need the m2m allowlist because of their yellow state). To be assessed whether to approve it with further conditional checks (e.g. on the attested model) or to block it.
+> 
+> - **[7]** AOSP test key `testkey_rsa2048` trusted by the manufacturer's bootloader: green state, but the key is in the blocklist.
