@@ -108,6 +108,20 @@ The two first-generation models use an older AVB layout than the other five.
   - **the rollback index is 0 on every vbmeta read**, so there is no protection against older builds;
   - the vbmeta digest can't be computed and the chained keys are unknown, because `system` and `vendor` were not extracted (on the Volla Phone X they weigh about 3 GB and 420 MB).
 
+### 2.5 Other keys in the `lk` and `ansuz` build 117
+
+Analysis of 14 December 2026 on the 7 available `lk` images (5 VollaOS, /e/OS `mimir`, iodéOS `ansuz`), compared with the MediaTek `lk` of the Gigaset GS6 and Teracube 2s.
+
+- **`testkey_rsa2048`** is the only known AVB key present: a single occurrence in every Volla `lk`.
+- **Key K0 (RSA-2048), stored right before `testkey_rsa2048`.** As an AVB blob its SHA-256 would be `30ff3647a550f8cb83ddaa715e24acbd5e5014090daea0792147b8123b25b2a8`. It is also in the GS6 and Teracube 2s `lk`: most likely a MediaTek default key.
+- **Two keys in MediaTek sample certificates** (`O=Mediatek, ST=Some-State, C=AU`, valid 2015–2035), also present in the GS6 and Teracube 2s `lk`:
+  - modulus with SHA-256 `9af8a28bf1096b58751ab5ef5f696c5df3050124bb9fec51bd9bf190d04c618f`;
+  - modulus with SHA-256 **`952a0d4b2ce11a057b3da1ba63105da1e4b5e52efab0cb16557ed267370e9506`**.
+- **The `ansuz` build 117 is recorded in the Volla device registry (test backend) with `verifiedBootKey` = `952a0d4b2ce11a057b3da1ba63105da1e4b5e52efab0cb16557ed267370e9506`**, i.e. exactly the SHA-256 of the modulus of the second MediaTek sample key. It is not the format used for the other builds, where the value is the SHA-256 of the AVB blob (`22de3994…`). For that build the bootloader therefore attested the MediaTek sample key as root of trust key, through a path other than the standard AVB verification: which one is not known.
+- **Consequence for io-wallet:** `952a0d4b…` is not in the blocklist. A device attesting it in the green state would pass the fallback. It is a MediaTek SDK sample key, also present on devices of other manufacturers: adding it to the manufacturer blocklist should be considered, together with `9af8a28b…` and K0 as a precaution.
+- **Teracube 2s:** its `lk` holds K0, `testkey_rsa2048` and the /e/OS key `bf7cb6d5…` in three consecutive blocks. If this is a list of keys trusted for AVB, the Teracube 2s would also accept as green an OS signed with the test key. To be verified.
+- **Limitation:** the bytes alone do not show which of these keys the bootloader uses for AVB. Establishing it requires disassembling the verification function (`avb_hal_verify_public_key`).
+
 ## 3. Comparison between OSes on Volla devices
 
 | | VollaOS (7 models) | /e/OS 4.5.1 (`mimir`) | iodéOS 7.11 (`ansuz`) |
@@ -127,7 +141,7 @@ The two first-generation models use an older AVB layout than the other five.
    - **ITW Att Auditor:** AOSP test key warning on all of them.
 4. **To ask Volla:**
    - whether it plans to ship an `lk` with its own key, i.e. a production AVB key instead of `testkey_rsa2048`;
-   - what the `952a0d4b…` key is, seen in the registry for a single `ansuz` build (build 117): it might be a trial of a switch to a production key;
+   - why `ansuz` build 117 attests `952a0d4b…` as its key, i.e. the SHA-256 of the modulus of a MediaTek sample key present in the `lk` (section 2.5);
    - why the chained keys are also the same on every model and on /e/OS.
 
 ## 5. Limitations
