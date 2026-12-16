@@ -189,3 +189,22 @@ python3 -I /home/user/OS_firmware_references/avb_firmware_audit.py \
   /home/user/OS_firmware_references/iodeOS_devices_20261213.json --select all \
   --workdir iodeOS_avb_audit --out iodeOS_avb_audit/iodeOS_avb_audit_results.json
 ```
+
+## 7. Update of 16 December 2026: Pixel 4a 5G and iodé's signed list
+
+On 16/12 iodé published a minisign-signed list of the verified boot keys of its relockable devices (`attestation_list_20261216/`). Its 17 keys match ours for all the 25 yellow devices of this note. The list also names five devices that were not in the list of 14/12.
+
+| Device | Codename | Package | Outcome |
+|---|---|---|---|
+| Google Pixel 4a 5G | `bramble` | `iode-8.0-20261204-bramble-fastboot.zip` (not on the official device page) | analysed, see below |
+| Google Pixel 10, 10a, 10 Pro, 10 Pro XL | `frankel`, `stallion`, `blazer`, `mustang` | no build in `ota/release` on 16/12 | to be analysed once the builds are out |
+
+**Pixel 4a 5G (`bramble`), iodéOS 8.0 (Android 17), build of 04/12/2026:**
+- **yellow** state, key `b7ae0c44374f4e794edd18d4a18782eb5dac386ede71feb43cc1f721e650b870` (RSA-4096), in the package as `avb_custom_key-bramble.bin`. It is the same key as the Pixel 5 (`redfin`), as stated in iodé's signed list;
+- chain identical to `redfin`: `vbmeta` and `boot` with `b7ae0c44…`, `vbmeta_system` with `1bb9f880…`. All signatures are valid;
+- rollback index 1793491200 (2026-11-01);
+- patch levels: system 2026-11-01, vendor and boot **2023-11-05**, as on `redfin` (vendor blobs frozen at Google's end of support);
+- vbmeta digest (expected `verifiedBootHash`) `40d6ac0b44b82e28a014e454c05f641b26c6f803051541103e6878549bd6b6c3`;
+- re-checked with `--analyze-dir` on the partitions: same values.
+
+Results: `iodeOS_avb_audit_results_20261216_bramble.json` and, with the 27 of 14/12, `iodeOS_avb_audit_results_20261216_merged.json`. Updated device list: `OS_firmware_references/iodeOS_devices_20261216.json` (entry 28).
