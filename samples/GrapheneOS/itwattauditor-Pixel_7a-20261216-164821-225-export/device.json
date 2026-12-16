@@ -1,0 +1,19 @@
+{
+  "manufacturer": "Google",
+  "brand": "google",
+  "model": "Pixel 7a",
+  "device": "lynx",
+  "product": "lynx",
+  "fingerprint": "google\/lynx\/lynx:17\/CP4A.261205.008.B2\/2026121001:user\/release-keys",
+  "release": "17",
+  "securityPatch": "2026-12-05",
+  "sdkInt": 37,
+  "firstApiLevel": 33,
+  "hardwareAttestationSupported": true,
+  "appAttestKeySupported": true,
+  "strongBox": true,
+  "appVersion": "0.1.0",
+  "appSigningCertificateDigests": [
+    "477cf555b636125b7bdaf126b694f3b990fdc4f8ae5247fdd29296becd160053"
+  ]
+}
