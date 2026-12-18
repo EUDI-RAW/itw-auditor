@@ -1,0 +1,187 @@
+{
+  "id": "20261218-080406-206-register",
+  "type": "register",
+  "createdAt": "2026-12-18T08:04:06.207Z",
+  "challenge": "1797581344.GFHOSIcPHWwSiJY26Rboig.Ystb8gAyGbTMp-fXQbqs1Q",
+  "certificates": [
+    "MIICuTCCAl+gAwIBAgIBATAKBggqhkjOPQQDAjAfMR0wGwYDVQQDExRBbmRyb2lkIEtleXN0b3JlIEtleTAeFw03MDAxMDEwMDAwMDBaFw00ODAxMDEwMDAwMDBaMB8xHTAbBgNVBAMTFEFuZHJvaWQgS2V5c3RvcmUgS2V5MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvS85vxOpUI8FFAFj4kVHBlZTaFrtB8UnspXwD0Ukh6NQTXR3fpb+VDuE26ugDSq1\/VsMzDjnbu03dAUrKL\/m5qOCAYowggGGMA4GA1UdDwEB\/wQEAwIHgDARBgorBgEEAdZ5AgE7BAMKAQIwggFfBgorBgEEAdZ5AgERBIIBTzCCAUsCAgEsCgECAgIBLAoBAgQ4MTc5NzU4MTM0NC5HRkhPU0ljUEhXd1NpSlkyNlJib2lnLllzdGI4Z0F5R2JUTXAtZlhRYnFzMVEEADBbv4U9CAIGAaKILf\/+v4VFSwRJMEcxITAfBBppdC5jYXBwdGVzdHMuaXR3YXR0YXVkaXRvcgIBATEiBCBHfPVVtjYSW3va8Sa2lPO5kP3E+K5SR\/3Skpa+zRYAUzCBoaEFMQMCAQKiAwIBA6MEAgIBAKUFMQMCAQSqAwIBAb+DdwIFAL+FPgMCAQC\/hUBMMEoEIMe8OdMRUJJ9kZFFqKnRUzAL51JTBhr7DNA+BkTOUEAYAQH\/CgEBBCBOrOC\/8YMwvZXE1FoGwGFzvjxPxhxnluY4drqd7mtug7+FQQUCAwKYEL+FQgUCAwMXdL+FTgYCBAE1KI2\/hU8GAgQBNSiNMAoGCCqGSM49BAMCA0gAMEUCIQCh8B8RAGTV6Hhw\/9oVczhizlZV1yogkj5YFPoMdScN+AIgLBf4mosyXzzY9W+G60QdTfD2EdsqIo\/BQz4WNWCKH4Q=",
+    "MIIC1zCCAn6gAwIBAgIBATAKBggqhkjOPQQDAjA\/MRIwEAYDVQQKEwlTdHJvbmdCb3gxKTAnBgNVBAMTIGM3ZDA1MmMwZDJmZWQxYzQzNWI1M2Q5Zjk1NDg1MTBhMB4XDTcwMDEwMTAwMDAwMFoXDTQ4MDEwMTAwMDAwMFowHzEdMBsGA1UEAxMUQW5kcm9pZCBLZXlzdG9yZSBLZXkwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARh0UM6nzT1Uo8i97KzdF5hSf8jIMepr6GeTLFQnoYhQ7b2LKVUjZPkNfMIonEmq4adDYgHd4\/W8TMb5d80CaBGo4IBiTCCAYUwDQYDVR0PAQH\/BAMDAQAwEQYKKwYBBAHWeQIBOwQDCgECMIIBXwYKKwYBBAHWeQIBEQSCAU8wggFLAgIBLAoBAgICASwKAQIEODE3OTc1ODEzNDQuR0ZIT1NJY1BIV3dTaUpZMjZSYm9pZy5Zc3RiOGdBeUdiVE1wLWZYUWJxczFRBAAwW7+FPQgCBgGiiC3\/jL+FRUsESTBHMSEwHwQaaXQuY2FwcHRlc3RzLml0d2F0dGF1ZGl0b3ICAQExIgQgR3z1VbY2Elt72vEmtpTzuZD9xPiuUkf90pKWvs0WAFMwgaGhBTEDAgEHogMCAQOjBAICAQClBTEDAgEEqgMCAQG\/g3cCBQC\/hT4DAgEAv4VATDBKBCDHvDnTEVCSfZGRRaip0VMwC+dSUwYa+wzQPgZEzlBAGAEB\/woBAQQgTqzgv\/GDML2VxNRaBsBhc748T8YcZ5bmOHa6ne5rboO\/hUEFAgMCmBC\/hUIFAgMDF3S\/hU4GAgQBNSiNv4VPBgIEATUojTAKBggqhkjOPQQDAgNHADBEAiBpqYeqxdh69ZPgj0oDncQKO36qx1uTWK\/nmpTHedmyegIgMyIT2xCjmijpypz4dAFDjJuiXzZsF15h4xqzsVVg6Ns=",
+    "MIICBTCCAaygAwIBAgIRAMfQUsDS\/tHENbU9n5VIUQowCgYIKoZIzj0EAwIwKTETMBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EzMB4XDTI2MTIxNDE2MjkyNloXDTI2MTIyNzIwMzMyNFowPzESMBAGA1UEChMJU3Ryb25nQm94MSkwJwYDVQQDEyBjN2QwNTJjMGQyZmVkMWM0MzViNTNkOWY5NTQ4NTEwYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABNMJ0w0YNY1vKl987pCkPFd1V4qnfcvecbMLOZ275sdFa4CsDclIIM8lWxhPhYHEjQDxoj+aKJngkExUl9mxSvSjgZ4wgZswHQYDVR0OBBYEFMvywH7ik0Pl2J\/6YiSTfC2JfIGYMB8GA1UdIwQYMBaAFA0yd2t\/Jxn94ow8FSGpafX2e1RBMA8GA1UdEwEB\/wQFMAMBAf8wDgYDVR0PAQH\/BAQDAgIEMDgGCisGAQQB1nkCAR4EKqUBGCADZkdvb2dsZQWhAWxOT1RfQVBQUk9WRUQHGgE1KO0IZnllbGxvdzAKBggqhkjOPQQDAgNHADBEAiBw+isJTcp9OWSOfN7Qeabo8OrG3yqjs95Sx3v2LuVhvwIgdAyxoKFtJu7VNNpRmTXGiGgl2W9g+KymExfFnOWQuf8=",
+    "MIIC7zCCAnWgAwIBAgITT\/maO811nAOm\/y1hcltYzz40rjAKBggqhkjOPQQDAzApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTIwHhcNMjYxMjE0MDkyNjI0WhcNMjcwMjIyMDkyNjIzWjApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTMwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAQHgcTORoctJmZLT22m9PZJe92C6RHi1FGi5nGTR3qt3JrB\/4fidJ7yfLiQbFV+2ppdlc7Zaga5UNF50NXlJomVo4IBejCCAXYwDgYDVR0PAQH\/BAQDAgIEMA8GA1UdEwEB\/wQFMAMBAf8wHQYDVR0OBBYEFA0yd2t\/Jxn94ow8FSGpafX2e1RBMB8GA1UdIwQYMBaAFMzKUIZMa9tKBuql7EwrS2Js212TMIGNBggrBgEFBQcBAQSBgDB+MHwGCCsGAQUFBzAChnBodHRwOi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjliY2E0OWQtMDAwMC0yNmVjLWJkZjEtMzRjN2U5Mzc5MGQ3LnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vZGJjOTI4OTk5M2Y1NzNjNThmZDAvY2EuY3J0MIGCBgNVHR8EezB5MHegdaBzhnFodHRwOi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjliY2E0OWQtMDAwMC0yNmVjLWJkZjEtMzRjN2U5Mzc5MGQ3LnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vZGJjOTI4OTk5M2Y1NzNjNThmZDAvY3JsLmNybDAKBggqhkjOPQQDAwNoADBlAjEAxW0rEZr0w2Be5OAqmXtCGEAllAhKyMUJygtUliki5p4AwmoeAg798FT7B2ll5HT8AjBiS2lkW4Kf2CKQtPzFcn+26wRhm9FGirkRj1xpexa42hu038+g2QnuVfXLbLWCDHI=",
+    "MIICZjCCAeugAwIBAgIRAJJCUBkZA+O6ZTIO\/WoghfswCgYIKoZIzj0EAwMwUjEcMBoGA1UEAwwTS2V5IEF0dGVzdGF0aW9uIENBMTEQMA4GA1UECwwHQW5kcm9pZDETMBEGA1UECgwKR29vZ2xlIExMQzELMAkGA1UEBhMCVVMwHhcNMjYwMjA5MTk1OTE4WhcNMjkwMjA4MTk1OTE4WjApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTIwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAARC\/mEw6jlnw7u6Y3iPUoD+niBmQFeHqMWXxFO+uTvgfD3YGRzTqP8Z2XPFg6PFuS1cAmLULwQWegHx10nmqBn7u0IgjwDxFCQRV1oAGLDqvOxBNS5j\/oYHAn9qyT+vsLWjga0wgaowHwYDVR0jBBgwFoAUUjK7LPtGQ5vc1oGpDmVm4DRB6kAwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cHM6Ly9hbmRyb2lkLmdvb2dsZWFwaXMuY29tL2F0dGVzdGF0aW9uL2tleV9jYTEuY3JsMA4GA1UdDwEB\/wQEAwIBBjAdBgNVHQ4EFgQUzMpQhkxr20oG6qXsTCtLYmzbXZMwDwYDVR0TAQH\/BAUwAwEB\/zAKBggqhkjOPQQDAwNpADBmAjEA9NvAWPq1mST9Uj\/1NzxJOcBNWj3lBKBS0ww1CsdIx17MPWJV9+LsbjeSz6QYc1SOAjEAsBfNai09FaG9SgfRCCk3UDT9scDP7+DYqvoQMTGR4\/68u32l2b1oEkEukrwYXHsi",
+    "MIICIjCCAaigAwIBAgIRAISp0Cl7DrWK5\/8OgN52BgUwCgYIKoZIzj0EAwMwUjEcMBoGA1UEAwwTS2V5IEF0dGVzdGF0aW9uIENBMTEQMA4GA1UECwwHQW5kcm9pZDETMBEGA1UECgwKR29vZ2xlIExMQzELMAkGA1UEBhMCVVMwHhcNMjUwNzE3MjIzMjE4WhcNMzUwNzE1MjIzMjE4WjBSMRwwGgYDVQQDDBNLZXkgQXR0ZXN0YXRpb24gQ0ExMRAwDgYDVQQLDAdBbmRyb2lkMRMwEQYDVQQKDApHb29nbGUgTExDMQswCQYDVQQGEwJVUzB2MBAGByqGSM49AgEGBSuBBAAiA2IABCPaI3FO3z5bBQo8cuiEas4HjqCtG\/mLFfRT0MsIssPBEEU5Cfbt6sH5yOAxqEi5QagpU1yX4HwnGb7OtBYpDTB57uH5Eczm34A5FNijV3s0\/f0UPl7zbJcTx6xwqMIRq6NCMEAwDwYDVR0TAQH\/BAUwAwEB\/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFFIyuyz7RkOb3NaBqQ5lZuA0QepAMAoGCCqGSM49BAMDA2gAMGUCMETfjPO\/HwqReR2CS7p0ZWoD\/LHs6hDi422opifHEUaYLxwGlT9SLdjkVpz0UUOR5wIxAIoGyxGKRHVTpqpGRFiJtQEOOTp\/+s1GcxeYuR2zh\/80lQyu9vAFCj6E4AXc+osmRg=="
+  ],
+  "details": {
+    "usedAttestKey": true,
+    "strongBox": true,
+    "fallbackReason": null,
+    "certificates": 6
+  },
+  "request": {
+    "challenge": "1797581344.GFHOSIcPHWwSiJY26Rboig.Ystb8gAyGbTMp-fXQbqs1Q",
+    "certificates": [
+      "MIICuTCCAl+gAwIBAgIBATAKBggqhkjOPQQDAjAfMR0wGwYDVQQDExRBbmRyb2lkIEtleXN0b3JlIEtleTAeFw03MDAxMDEwMDAwMDBaFw00ODAxMDEwMDAwMDBaMB8xHTAbBgNVBAMTFEFuZHJvaWQgS2V5c3RvcmUgS2V5MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvS85vxOpUI8FFAFj4kVHBlZTaFrtB8UnspXwD0Ukh6NQTXR3fpb+VDuE26ugDSq1\/VsMzDjnbu03dAUrKL\/m5qOCAYowggGGMA4GA1UdDwEB\/wQEAwIHgDARBgorBgEEAdZ5AgE7BAMKAQIwggFfBgorBgEEAdZ5AgERBIIBTzCCAUsCAgEsCgECAgIBLAoBAgQ4MTc5NzU4MTM0NC5HRkhPU0ljUEhXd1NpSlkyNlJib2lnLllzdGI4Z0F5R2JUTXAtZlhRYnFzMVEEADBbv4U9CAIGAaKILf\/+v4VFSwRJMEcxITAfBBppdC5jYXBwdGVzdHMuaXR3YXR0YXVkaXRvcgIBATEiBCBHfPVVtjYSW3va8Sa2lPO5kP3E+K5SR\/3Skpa+zRYAUzCBoaEFMQMCAQKiAwIBA6MEAgIBAKUFMQMCAQSqAwIBAb+DdwIFAL+FPgMCAQC\/hUBMMEoEIMe8OdMRUJJ9kZFFqKnRUzAL51JTBhr7DNA+BkTOUEAYAQH\/CgEBBCBOrOC\/8YMwvZXE1FoGwGFzvjxPxhxnluY4drqd7mtug7+FQQUCAwKYEL+FQgUCAwMXdL+FTgYCBAE1KI2\/hU8GAgQBNSiNMAoGCCqGSM49BAMCA0gAMEUCIQCh8B8RAGTV6Hhw\/9oVczhizlZV1yogkj5YFPoMdScN+AIgLBf4mosyXzzY9W+G60QdTfD2EdsqIo\/BQz4WNWCKH4Q=",
+      "MIIC1zCCAn6gAwIBAgIBATAKBggqhkjOPQQDAjA\/MRIwEAYDVQQKEwlTdHJvbmdCb3gxKTAnBgNVBAMTIGM3ZDA1MmMwZDJmZWQxYzQzNWI1M2Q5Zjk1NDg1MTBhMB4XDTcwMDEwMTAwMDAwMFoXDTQ4MDEwMTAwMDAwMFowHzEdMBsGA1UEAxMUQW5kcm9pZCBLZXlzdG9yZSBLZXkwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARh0UM6nzT1Uo8i97KzdF5hSf8jIMepr6GeTLFQnoYhQ7b2LKVUjZPkNfMIonEmq4adDYgHd4\/W8TMb5d80CaBGo4IBiTCCAYUwDQYDVR0PAQH\/BAMDAQAwEQYKKwYBBAHWeQIBOwQDCgECMIIBXwYKKwYBBAHWeQIBEQSCAU8wggFLAgIBLAoBAgICASwKAQIEODE3OTc1ODEzNDQuR0ZIT1NJY1BIV3dTaUpZMjZSYm9pZy5Zc3RiOGdBeUdiVE1wLWZYUWJxczFRBAAwW7+FPQgCBgGiiC3\/jL+FRUsESTBHMSEwHwQaaXQuY2FwcHRlc3RzLml0d2F0dGF1ZGl0b3ICAQExIgQgR3z1VbY2Elt72vEmtpTzuZD9xPiuUkf90pKWvs0WAFMwgaGhBTEDAgEHogMCAQOjBAICAQClBTEDAgEEqgMCAQG\/g3cCBQC\/hT4DAgEAv4VATDBKBCDHvDnTEVCSfZGRRaip0VMwC+dSUwYa+wzQPgZEzlBAGAEB\/woBAQQgTqzgv\/GDML2VxNRaBsBhc748T8YcZ5bmOHa6ne5rboO\/hUEFAgMCmBC\/hUIFAgMDF3S\/hU4GAgQBNSiNv4VPBgIEATUojTAKBggqhkjOPQQDAgNHADBEAiBpqYeqxdh69ZPgj0oDncQKO36qx1uTWK\/nmpTHedmyegIgMyIT2xCjmijpypz4dAFDjJuiXzZsF15h4xqzsVVg6Ns=",
+      "MIICBTCCAaygAwIBAgIRAMfQUsDS\/tHENbU9n5VIUQowCgYIKoZIzj0EAwIwKTETMBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EzMB4XDTI2MTIxNDE2MjkyNloXDTI2MTIyNzIwMzMyNFowPzESMBAGA1UEChMJU3Ryb25nQm94MSkwJwYDVQQDEyBjN2QwNTJjMGQyZmVkMWM0MzViNTNkOWY5NTQ4NTEwYTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABNMJ0w0YNY1vKl987pCkPFd1V4qnfcvecbMLOZ275sdFa4CsDclIIM8lWxhPhYHEjQDxoj+aKJngkExUl9mxSvSjgZ4wgZswHQYDVR0OBBYEFMvywH7ik0Pl2J\/6YiSTfC2JfIGYMB8GA1UdIwQYMBaAFA0yd2t\/Jxn94ow8FSGpafX2e1RBMA8GA1UdEwEB\/wQFMAMBAf8wDgYDVR0PAQH\/BAQDAgIEMDgGCisGAQQB1nkCAR4EKqUBGCADZkdvb2dsZQWhAWxOT1RfQVBQUk9WRUQHGgE1KO0IZnllbGxvdzAKBggqhkjOPQQDAgNHADBEAiBw+isJTcp9OWSOfN7Qeabo8OrG3yqjs95Sx3v2LuVhvwIgdAyxoKFtJu7VNNpRmTXGiGgl2W9g+KymExfFnOWQuf8=",
+      "MIIC7zCCAnWgAwIBAgITT\/maO811nAOm\/y1hcltYzz40rjAKBggqhkjOPQQDAzApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTIwHhcNMjYxMjE0MDkyNjI0WhcNMjcwMjIyMDkyNjIzWjApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTMwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAQHgcTORoctJmZLT22m9PZJe92C6RHi1FGi5nGTR3qt3JrB\/4fidJ7yfLiQbFV+2ppdlc7Zaga5UNF50NXlJomVo4IBejCCAXYwDgYDVR0PAQH\/BAQDAgIEMA8GA1UdEwEB\/wQFMAMBAf8wHQYDVR0OBBYEFA0yd2t\/Jxn94ow8FSGpafX2e1RBMB8GA1UdIwQYMBaAFMzKUIZMa9tKBuql7EwrS2Js212TMIGNBggrBgEFBQcBAQSBgDB+MHwGCCsGAQUFBzAChnBodHRwOi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjliY2E0OWQtMDAwMC0yNmVjLWJkZjEtMzRjN2U5Mzc5MGQ3LnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vZGJjOTI4OTk5M2Y1NzNjNThmZDAvY2EuY3J0MIGCBgNVHR8EezB5MHegdaBzhnFodHRwOi8vcHJpdmF0ZWNhLWNvbnRlbnQtNjliY2E0OWQtMDAwMC0yNmVjLWJkZjEtMzRjN2U5Mzc5MGQ3LnN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20vZGJjOTI4OTk5M2Y1NzNjNThmZDAvY3JsLmNybDAKBggqhkjOPQQDAwNoADBlAjEAxW0rEZr0w2Be5OAqmXtCGEAllAhKyMUJygtUliki5p4AwmoeAg798FT7B2ll5HT8AjBiS2lkW4Kf2CKQtPzFcn+26wRhm9FGirkRj1xpexa42hu038+g2QnuVfXLbLWCDHI=",
+      "MIICZjCCAeugAwIBAgIRAJJCUBkZA+O6ZTIO\/WoghfswCgYIKoZIzj0EAwMwUjEcMBoGA1UEAwwTS2V5IEF0dGVzdGF0aW9uIENBMTEQMA4GA1UECwwHQW5kcm9pZDETMBEGA1UECgwKR29vZ2xlIExMQzELMAkGA1UEBhMCVVMwHhcNMjYwMjA5MTk1OTE4WhcNMjkwMjA4MTk1OTE4WjApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQDEwlEcm9pZCBDQTIwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAARC\/mEw6jlnw7u6Y3iPUoD+niBmQFeHqMWXxFO+uTvgfD3YGRzTqP8Z2XPFg6PFuS1cAmLULwQWegHx10nmqBn7u0IgjwDxFCQRV1oAGLDqvOxBNS5j\/oYHAn9qyT+vsLWjga0wgaowHwYDVR0jBBgwFoAUUjK7LPtGQ5vc1oGpDmVm4DRB6kAwRwYDVR0fBEAwPjA8oDqgOIY2aHR0cHM6Ly9hbmRyb2lkLmdvb2dsZWFwaXMuY29tL2F0dGVzdGF0aW9uL2tleV9jYTEuY3JsMA4GA1UdDwEB\/wQEAwIBBjAdBgNVHQ4EFgQUzMpQhkxr20oG6qXsTCtLYmzbXZMwDwYDVR0TAQH\/BAUwAwEB\/zAKBggqhkjOPQQDAwNpADBmAjEA9NvAWPq1mST9Uj\/1NzxJOcBNWj3lBKBS0ww1CsdIx17MPWJV9+LsbjeSz6QYc1SOAjEAsBfNai09FaG9SgfRCCk3UDT9scDP7+DYqvoQMTGR4\/68u32l2b1oEkEukrwYXHsi",
+      "MIICIjCCAaigAwIBAgIRAISp0Cl7DrWK5\/8OgN52BgUwCgYIKoZIzj0EAwMwUjEcMBoGA1UEAwwTS2V5IEF0dGVzdGF0aW9uIENBMTEQMA4GA1UECwwHQW5kcm9pZDETMBEGA1UECgwKR29vZ2xlIExMQzELMAkGA1UEBhMCVVMwHhcNMjUwNzE3MjIzMjE4WhcNMzUwNzE1MjIzMjE4WjBSMRwwGgYDVQQDDBNLZXkgQXR0ZXN0YXRpb24gQ0ExMRAwDgYDVQQLDAdBbmRyb2lkMRMwEQYDVQQKDApHb29nbGUgTExDMQswCQYDVQQGEwJVUzB2MBAGByqGSM49AgEGBSuBBAAiA2IABCPaI3FO3z5bBQo8cuiEas4HjqCtG\/mLFfRT0MsIssPBEEU5Cfbt6sH5yOAxqEi5QagpU1yX4HwnGb7OtBYpDTB57uH5Eczm34A5FNijV3s0\/f0UPl7zbJcTx6xwqMIRq6NCMEAwDwYDVR0TAQH\/BAUwAwEB\/zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFFIyuyz7RkOb3NaBqQ5lZuA0QepAMAoGCCqGSM49BAMDA2gAMGUCMETfjPO\/HwqReR2CS7p0ZWoD\/LHs6hDi422opifHEUaYLxwGlT9SLdjkVpz0UUOR5wIxAIoGyxGKRHVTpqpGRFiJtQEOOTp\/+s1GcxeYuR2zh\/80lQyu9vAFCj6E4AXc+osmRg=="
+    ]
+  },
+  "response": {
+    "ok": true,
+    "result": "Registration accepted",
+    "os": "iodeos",
+    "attestKeyPinned": true,
+    "fallbackAvailable": true,
+    "registration": "eyJoYXJkd2FyZUtleSI6Ik1Ga3dFd1lIS29aSXpqMENBUVlJS29aSXpqMERBUWNEUWdBRXZTODV2eE9wVUk4RkZBRmo0a1ZIQmxaVGFGcnRCOFVuc3BYd0QwVWtoNk5RVFhSM2ZwYitWRHVFMjZ1Z0RTcTEvVnNNekRqbmJ1MDNkQVVyS0wvbTVnPT0iLCJhdHRlc3RLZXkiOiJNRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVZZEZET3A4MDlWS1BJdmV5czNSZVlVbi9JeURIcWEraG5reXhVSjZHSVVPMjlpeWxWSTJUNURYekNLSnhKcXVHblEySUIzZVAxdkV6RytYZk5BbWdSZz09IiwidmVyaWZpZWRCb290U3RhdGUiOjEsInZlcmlmaWVkQm9vdEtleSI6ImM3YmMzOWQzMTE1MDkyN2Q5MTkxNDVhOGE5ZDE1MzMwMGJlNzUyNTMwNjFhZmIwY2QwM2UwNjQ0Y2U1MDQwMTgiLCJvcyI6ImlvZGVvcyIsImlhdCI6MTc5NzU4MTA0NH0.xxBB1BTLf9RnwFw-pzyaxtI87X6TPi4JvL-MDVGxa_M",
+    "report": {
+      "certificates": [
+        {
+          "subject": "CN=Android Keystore Key",
+          "issuer": "CN=Android Keystore Key",
+          "serialNumber": "01",
+          "validFrom": "1970-01-01T00:00:00.000Z",
+          "validTo": "2048-01-01T00:00:00.000Z",
+          "publicKeyType": "ec",
+          "spkiSha256": "0984aeae50aafa9254cb445cd442ed31114f3ace563f1b8825ebf02b588904fd"
+        },
+        {
+          "subject": "CN=Android Keystore Key",
+          "issuer": "O=StrongBox\nCN=c7d052c0d2fed1c435b53d9f9548510a",
+          "serialNumber": "01",
+          "validFrom": "1970-01-01T00:00:00.000Z",
+          "validTo": "2048-01-01T00:00:00.000Z",
+          "publicKeyType": "ec",
+          "spkiSha256": "aa61849cf93cf9322e76e5966606cccd7a724f435bf49fc43f98d176886d0d87"
+        },
+        {
+          "subject": "O=StrongBox\nCN=c7d052c0d2fed1c435b53d9f9548510a",
+          "issuer": "O=Google LLC\nCN=Droid CA3",
+          "serialNumber": "c7d052c0d2fed1c435b53d9f9548510a",
+          "validFrom": "2026-12-14T16:29:26.000Z",
+          "validTo": "2026-12-27T20:33:24.000Z",
+          "publicKeyType": "ec",
+          "spkiSha256": "72bf05962d5c45d84191b13bbb041eba0a6414155588daf4d208dc8413b94bb1"
+        },
+        {
+          "subject": "O=Google LLC\nCN=Droid CA3",
+          "issuer": "O=Google LLC\nCN=Droid CA2",
+          "serialNumber": "4ff99a3bcd759c03a6ff2d61725b58cf3e34ae",
+          "validFrom": "2026-12-14T09:26:24.000Z",
+          "validTo": "2027-02-22T09:26:23.000Z",
+          "publicKeyType": "ec",
+          "spkiSha256": "8e53112563ca4a595c126250fac21f07f50ff745db081e1ee98be9124d63205e"
+        },
+        {
+          "subject": "O=Google LLC\nCN=Droid CA2",
+          "issuer": "CN=Key Attestation CA1\nOU=Android\nO=Google LLC\nC=US",
+          "serialNumber": "924250191903e3ba65320efd6a2085fb",
+          "validFrom": "2026-02-09T19:59:18.000Z",
+          "validTo": "2029-02-08T19:59:18.000Z",
+          "publicKeyType": "ec",
+          "spkiSha256": "bddcd23337d7f2e2dd567ac9040aaafc0db097d4c597c2ad2b8a7691bd0ca4aa"
+        },
+        {
+          "subject": "CN=Key Attestation CA1\nOU=Android\nO=Google LLC\nC=US",
+          "issuer": "CN=Key Attestation CA1\nOU=Android\nO=Google LLC\nC=US",
+          "serialNumber": "84a9d0297b0eb58ae7ff0e80de760605",
+          "validFrom": "2025-07-17T22:32:18.000Z",
+          "validTo": "2035-07-15T22:32:18.000Z",
+          "publicKeyType": "ec",
+          "spkiSha256": "3ee44512a1af2beb39c889490c60ea3f82e43f5d5a5532f5ab9419f676cd07ec"
+        }
+      ],
+      "attestedKey": {
+        "attestationVersion": 300,
+        "attestationSecurityLevel": "StrongBox",
+        "keymasterVersion": 300,
+        "keymasterSecurityLevel": "StrongBox",
+        "attestationChallenge": "1797581344.GFHOSIcPHWwSiJY26Rboig.Ystb8gAyGbTMp-fXQbqs1Q",
+        "purposes": [
+          "SIGN"
+        ],
+        "origin": "GENERATED",
+        "rootOfTrust": {
+          "deviceLocked": true,
+          "verifiedBootState": "SelfSigned (yellow)",
+          "verifiedBootKey": "c7bc39d31150927d919145a8a9d153300be75253061afb0cd03e0644ce504018",
+          "verifiedBootHash": "4eace0bff18330bd95c4d45a06c06173be3c4fc61c6796e63876ba9dee6b6e83"
+        },
+        "osVersion": 170000,
+        "osPatchLevel": 202612,
+        "vendorPatchLevel": "20261005",
+        "bootPatchLevel": "20261005",
+        "attestationApplicationId": {
+          "packages": [
+            {
+              "name": "it.capptests.itwattauditor",
+              "version": 1
+            }
+          ],
+          "signatureDigests": [
+            "477cf555b636125b7bdaf126b694f3b990fdc4f8ae5247fdd29296becd160053"
+          ]
+        }
+      },
+      "attestKey": {
+        "attestationVersion": 300,
+        "attestationSecurityLevel": "StrongBox",
+        "keymasterVersion": 300,
+        "keymasterSecurityLevel": "StrongBox",
+        "attestationChallenge": "1797581344.GFHOSIcPHWwSiJY26Rboig.Ystb8gAyGbTMp-fXQbqs1Q",
+        "purposes": [
+          "ATTEST_KEY"
+        ],
+        "origin": "GENERATED",
+        "rootOfTrust": {
+          "deviceLocked": true,
+          "verifiedBootState": "SelfSigned (yellow)",
+          "verifiedBootKey": "c7bc39d31150927d919145a8a9d153300be75253061afb0cd03e0644ce504018",
+          "verifiedBootHash": "4eace0bff18330bd95c4d45a06c06173be3c4fc61c6796e63876ba9dee6b6e83"
+        },
+        "osVersion": 170000,
+        "osPatchLevel": 202612,
+        "vendorPatchLevel": "20261005",
+        "bootPatchLevel": "20261005",
+        "attestationApplicationId": {
+          "packages": [
+            {
+              "name": "it.capptests.itwattauditor",
+              "version": 1
+            }
+          ],
+          "signatureDigests": [
+            "477cf555b636125b7bdaf126b694f3b990fdc4f8ae5247fdd29296becd160053"
+          ]
+        }
+      },
+      "chain": {
+        "rootType": "rkp",
+        "rootKey": "google-ec-p384",
+        "intermediateCaIndex": 2,
+        "intermediateCaSpkiSha256": "72bf05962d5c45d84191b13bbb041eba0a6414155588daf4d208dc8413b94bb1",
+        "provisioningInfo": {
+          "certsIssued": 32,
+          "manufacturer": "Google",
+          "build": {
+            "status": "NOT_APPROVED"
+          },
+          "provisionedPatchLevel": 20261101,
+          "provisionedVerifiedBootState": "yellow",
+          "raw": {
+            "1": 32,
+            "3": "Google",
+            "5": {
+              "1": "NOT_APPROVED"
+            },
+            "7": 20261101,
+            "8": "yellow"
+          }
+        }
+      },
+      "warnings": []
+    }
+  },
+  "httpStatus": 200
+}
