@@ -11,7 +11,7 @@ Device information (_manufacturer, model, Android version / OS build fingerprint
 
 ### Android OS without GMS/MADA certification
 
-_Status as of December 16, 2026_
+_Status as of December 19, 2026_
 
 ------------
 
@@ -29,20 +29,16 @@ An automated (machine-to-machine) mechanism for verifying the integrity of [lock
 
 Some devices can't fully pass the registration + assertion process while running /e/OS even with locked bootloader = only partial exports can be saved/shared from ITW ATT Auditor.
 
-Only the following devices running /e/OS with locked bootloader can pass it by now :
-
-- Fairphone 5 (FP5)
-- Fairphone Gen.6/6+ (FP6)
-
-- Gigaset GS6/GS6 Pro (GS6_Venus)
-
-- SHIFTphone 8 (otter)
-
-- Murena One (one)
-- Murena Two (two)
-
-- Teracube 2e (emerald)
-- Teracube 2s (sapphire)
+> The following devices running /e/OS with locked bootloader are **expected to pass both registration and assertion by now** :
+> 
+> - Fairphone 5 (FP5)
+> - Fairphone Gen.6/6+ (FP6)
+> 
+> - Gigaset GS6/GS6 Pro (GS6_Venus)
+> 
+> - SHIFTphone 8 (otter)
+> 
+> - Teracube 2s (sapphire)
 
 ---------------
 
@@ -56,7 +52,13 @@ All devices listed in the official [Attestation Compatibility Guide](https://gra
 
 On December 16th 2026 iodé Technologies has published the official page for [Device Integrity Attestation](https://gitlab.iode.tech/ota/ota/-/tree/master/signing) of its supported devices with locked bootloader.
 
-The ITW ATT Auditor backend has already been set up in accordance with iodé's official instructions. Therefore, all locked-bootloader devices supported by iodéOS and listed on that page should now fully pass both registration and assertion.
+The ITW ATT Auditor backend has already been set up in accordance with iodé's official instructions. Therefore, most locked-bootloader devices supported by iodéOS and listed on that page are expected to pass both registration and assertion.
+
+> The following devices are **NOT expected to fully pass both steps** :
+> 
+> - Google Pixel 3, 4, 4a, 4a (5G) and 5
+> - Fairphone 4
+> - SHIFT6mq
 
 ----------------
 
