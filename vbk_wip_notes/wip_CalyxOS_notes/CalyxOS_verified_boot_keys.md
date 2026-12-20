@@ -1,6 +1,6 @@
 # CalyxOS: AVB keys and hardware attestation verification
 
-Working note, updated on December 3, 2026.
+Working note of December 3, 2026, updated on December 20, 2026 with the verification on the factory packages of all 30 devices and with the JSON list CalyxOS is preparing.
 
 Source: [calyxos.org/install/verify/#boot-verification](https://calyxos.org/install/verify/#boot-verification), downloaded on December 3, 2026 (`Last-Modified: Thu, 03 Dec 2026 00:07:19 GMT`).
 
@@ -37,21 +37,39 @@ The values are shown in lowercase. On the website the Fairphone values are in up
 
 | Devices | Published value | Reason |
 |---|---|---|
-| moto g 5G - 2024 (`fogo`), moto g84 5G (`bangkk`), moto g34 5G and g45 5G (`fogos`), moto g52 (`rhode`), moto g42 (`hawao`), moto g32 (`devon`) | 8 characters with a `0x` prefix (e.g. `0x9AFEBA34`) | Short identifier shown by the bootloader, not the full SHA-256 fingerprint. How it is computed is unknown. |
-| Pixel 5a (5G) (`barbet`), Pixel 4a (5G) (`bramble`), Pixel 5 (`redfin`) | 8 characters (e.g. `D4E69324`) | Short identifier shown by the bootloader, not the full fingerprint. |
-| SHIFTphone 8 (`otter`) | "No warning screen" | No value published. |
+| moto g 5G - 2024 (`fogo`), moto g84 5G (`bangkk`), moto g34 5G and g45 5G (`fogos`), moto g52 (`rhode`), moto g42 (`hawao`), moto g32 (`devon`) | 8 characters with a `0x` prefix (e.g. `0x9AFEBA34`) | Short identifier shown by the bootloader, not the full SHA-256 fingerprint. **Update of 20 December 2026:** it is the first 4 bytes of the SHA-256 fingerprint, verified on the factory packages (`CalyxOS_AVB_keys_EN.md`, section 3). |
+| Pixel 5a (5G) (`barbet`), Pixel 4a (5G) (`bramble`), Pixel 5 (`redfin`) | 8 characters (e.g. `D4E69324`) | Short identifier shown by the bootloader, not the full fingerprint. Here too it is the first 4 bytes of the SHA-256 fingerprint (verified on 20 December 2026). |
+| SHIFTphone 8 (`otter`) | "No warning screen" | No value published: green state, with the CalyxOS key (`6a0baa04…`) compiled into SHIFT's bootloader (verified on 20 December 2026). |
+
+### Keys of the excluded devices, verified on the factory packages (20 December 2026)
+
+For the 10 devices without a full fingerprint, the key was taken from the vbmeta of the CalyxOS 8.0.6.20 factory packages (`CalyxOS_AVB_keys_EN.md`, section 3). For the 9 with a short identifier, the first 8 characters match the published one.
+
+| Device | Codename | AVB key (SHA-256, `verifiedBootKey`) | State |
+|---|---|---|---|
+| moto g 5G - 2024 | `fogo` | `9afeba34bb249b5cf12c83ce5004b99ad6b9704ffd1c74b0ad993cfb6a148829` | yellow |
+| moto g84 5G | `bangkk` | `701182c71c53930d8b3b34924cb7a55cb13261e89717b8d440960d4bebc9b402` | yellow |
+| moto g34 5G and g45 5G | `fogos` | `4cb8ba1694126a92e93ed601a8549c9d9aede27bd1836be09614c03eca60558b` | yellow |
+| moto g52 | `rhode` | `0acbc2908c7f42dedc86ccf2ef484dde0c46980f65b680e666e4cb3ff48cd132` | yellow |
+| moto g42 | `hawao` | `79d64bb84c24baccf300b84a365bcf3711e15e592151e704b8a3292f249acd1b` | yellow |
+| moto g32 | `devon` | `ec55341005e4864e1b5435cec7a541d9b33a8ad7d7946584dc5cfd8a48b36566` | yellow |
+| Pixel 5a (5G) | `barbet` | `d4e69324610d0d3365e2e1968b673cced4a99cf247b2b05e408c2e1c2280e5dc` | yellow |
+| Pixel 4a (5G) | `bramble` | `3582dabba66b18067426ab2930974d6bed25b6689e37b66797aaebf06c1f55c6` | yellow |
+| Pixel 5 | `redfin` | `ed180e99a5955910f66882d75f1050b978fc79c5bbc7152118bc9d638e7d39ba` | yellow |
+| SHIFTphone 8 | `otter` | `6a0baa0465829fabb6e61b0404b69b447f0358818abb1e04be2b772dd6d70207` | green (key in SHIFT's bootloader) |
 
 ## No machine-verifiable mechanism
 
 - **The page is static.** Its only script (`/assets/js/main.js`) just handles the menus: it calls no API and loads no data. The table is written directly in the HTML.
 - **No signed JSON, no API, no signature on the table.** The only guarantee on the values is the HTTPS connection to the website.
+- **In preparation (since 19 December 2026):** CalyxOS is preparing a JSON list of AVB keys for attestation (issue #3760), in the same format as GrapheneOS and iodé (`{"verifiedBootKeys":[...],"timestamp":N}`). The draft has 31 SHA-256 fingerprints: the keys of all 30 devices plus `c9642881…`, which doesn't match any supported device. The signature is under discussion: we suggested minisign or SSHSIG with an offline key on a hardware token, the production HSM is not needed.
 - **The published signatures only cover the downloaded files:**
   - images up to July 2025: minisign, with the minisign key GPG-signed by Nicholas Merrill;
   - from version 7.0.0.0: SHA-256 checksums only;
   - the [CalyxOS/releases](https://gitlab.com/CalyxOS/releases) repository, mirrored on GitHub, only contains signatures and checksums of the files, not the AVB keys.
 - **The stated purpose is a visual check**: comparing the fingerprint shown on the warning screen at each boot with the one in the table. The page doesn't mention hardware attestation and there is no verification service.
-- **Difference with GrapheneOS**: GrapheneOS also publishes its keys in its attestation compatibility guide and embeds them in the Auditor app, with a dedicated attestation service. Nothing equivalent exists for CalyxOS.
-- **Verified on the packages (13 December 2026)**: the 20 64-character values match the vbmeta key of the official CalyxOS 8.0.6.20 factory packages (`CalyxOS_AVB_keys_factory_packages.md`). A real attestation from a device running official CalyxOS is still needed to confirm it.
+- **Difference with GrapheneOS and iodé**: GrapheneOS publishes its keys in a signed list (`attestation.json`), in its attestation compatibility guide and in the Auditor app, with a dedicated attestation service. iodé publishes a signed list in the same format. Nothing equivalent exists for CalyxOS yet = [the signed list WIP in CalyxOS issue 3760](https://gitlab.com/CalyxOS/calyxos/-/work_items/3760) would fill the gap.
+- **Verified on the packages (13 and 20 December 2026)**: the keys of all 30 devices match the vbmeta key of the official CalyxOS 8.0.6.20 factory packages (`CalyxOS_AVB_keys_EN.md`): the 20 64-character values, the 9 short identifiers (first 4 bytes of the fingerprint) and the SHIFTphone 8 key. A real attestation from a device running official CalyxOS is still needed to confirm it, requested from CalyxOS with ITW Att Auditor 0.1.1.
 
 ## Contacts
 
@@ -60,4 +78,6 @@ The values are shown in lowercase. On the website the Fairphone values are in up
   - **help**: member helpdesk
   - **abuse**: abuse reports
   - **hostmaster**
+- Successfully established contact via official Matrix rooms and GitLab issue tracker
+
 

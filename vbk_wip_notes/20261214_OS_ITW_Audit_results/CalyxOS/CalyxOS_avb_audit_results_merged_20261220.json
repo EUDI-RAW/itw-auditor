@@ -1,0 +1,2110 @@
+[
+ {
+  "device": "The Fairphone (Gen. 6 and Gen. 6+)",
+  "codename": "FP6",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "05aaa5de1f3dffd16aab42240fe6f332caee8e1b",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "ed3e7a12e9ab0d8ae694a20c88bd2943f55b2a5195a14fe726e555f652b91d76",
+  "security_patch": {
+   "system": "2026-10-05",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "Fairphone/calyx_FP6/FP6:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744",
+    "rollback_index": 1791158400,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744",
+    "rollback_index": 1791158400,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "recovery",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744",
+    "rollback_index": 1,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ffdbda58783ba938d6e921a98f99414c851b0b9b299103f846204e9421742744",
+    "rollback_index": 1791158400,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "0_xbl.img",
+   "1_abl.img",
+   "1_xbl_config.img",
+   "1_xbl_ramdump.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "init_boot.img",
+   "recovery.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img",
+   "xbl_ramdump.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\FP6_8.0.6.20"
+ },
+ {
+  "device": "Fairphone 5",
+  "codename": "FP5",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "ac125959f746cedccdd0c9737e6d57503c5648191237a2e395db3e3433f930b5",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "efbe8002ce40227bc11d028e32e7b7451d8453c1",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "5c46560fa2063de67569a5d523a5290b3aa8cdd37770dbb4d3b7622b91525c07",
+  "security_patch": {
+   "system": "2026-11-05",
+   "vendor": "2026-11-05",
+   "boot": "2026-11-05"
+  },
+  "fingerprint": "Fairphone/calyx_FP5/FP5:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ac125959f746cedccdd0c9737e6d57503c5648191237a2e395db3e3433f930b5",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ac125959f746cedccdd0c9737e6d57503c5648191237a2e395db3e3433f930b5",
+    "rollback_index": 1793836800,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "0_xbl.img",
+   "1_abl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\FP5_8.0.6.20"
+ },
+ {
+  "device": "Fairphone 4",
+  "codename": "FP4",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "be58b05164dc19f6c2bc860f0334153d2a989949b4ea42cdb66792d2f626ab9e",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "60a11f1860d0a6d1dc59b9e5ccb582b1b3dd1628",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "b61282e5c0a1e82cb03f869adc7ada639665e0ce41c5ec0ad4e84c37bbab85f2",
+  "security_patch": {
+   "system": "2026-10-05",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "Fairphone/calyx_FP4/FP4:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "be58b05164dc19f6c2bc860f0334153d2a989949b4ea42cdb66792d2f626ab9e",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "be58b05164dc19f6c2bc860f0334153d2a989949b4ea42cdb66792d2f626ab9e",
+    "rollback_index": 1791158400,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "0_abl.img",
+   "0_xbl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "recovery.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\FP4_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 10a",
+  "codename": "stallion",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "57401f6661efcdf1526ed776038116d456314739",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "72afc03fcdaf64ae4d9519b22796d0dd6ee0f6a1270516183e46d01a769b8635",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9402c6e3f5fcc0003896f9cc323eb9710cfe6fd525c2c040f3b9eb5e0b51b266",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-stallion-stallion-17.0-15819938.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\stallion_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 9a",
+  "codename": "tegu",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "3f992388604e8dba59fd5aa42bcb96e5eb082d95",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "15081bae246d823f5ad7f3d7987b9e37425a1800e689cda6652f219389226c04",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b23527253f7c37fc4f165a99f7b61bb54d917b11f50c3c7ebdf6a153df84f30b",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-tegu-tegu-17.0-15819938.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\tegu_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 9 Pro Fold",
+  "codename": "comet",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "ae8561c1dee46fad8cd8bc5cac054d4b043d7a41",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "039101d5b56a7fba63502eaed873c4cc2a29b392059f33c02b30b8b6939ea853",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "541b24ef3725a0d77a5f717e23dfd409794774db989f16c2051c4bb69f04665c",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-comet-ripcurrentpro-17.0-16118441.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\comet_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 9 Pro XL",
+  "codename": "komodo",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "d65818f22f3147ca5037e8b739de899b5f126e4f",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "449856150ff875e43891562c983bb7ab0b99b1a4ba7a0291acda75104e7a5884",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "a013de964c04255353bc923f800efd3fb1f1714c34fce7dcfec1d810c4c5b1a5",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-komodo-ripcurrentpro-17.0-15819938.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\komodo_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 9 Pro",
+  "codename": "caiman",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "8136f87b6803839c77df98ebf8c30d1fdf66aa6a",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "f512a1d366e5450c0eb6b13948c89caa03e15c251a6478ad86255342675101b7",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "c43bbece2eb6dfa22e61add7affaf20b0be0960f1c20b32ec011beef2ccb74ca",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-caiman-ripcurrentpro-17.0-15819938.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\caiman_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 9",
+  "codename": "tokay",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "c9ec878d030a85a9bd76504cfb5b3a9f0d167eb1",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "b2509f85c156e87cc40579370c4dd313bc59c5e0223d333f7678c0c9d6237f4f",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "7a60257fe47a55baeeb832ce91dc84c022918c93d5c175a1377b4b6a37062e11",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-tokay-ripcurrentpro-17.0-15819938.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\tokay_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 8a",
+  "codename": "akita",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "f736f250c78bd490ee202f5cb3dce3280491ecd1",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "acabc6cd38f6905543e4b591b691a8e96445a1c1a53d63834db821a3b728b053",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "542c5b17d34154c0f1c835b975c6e7cacc6d3386afa13c058313f6759efca582",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-akita-akita-17.0-15681527.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\akita_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 8 Pro",
+  "codename": "husky",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "f63a58870625a1b0a7192b29f46f1a308a61d93c",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "30ca54116dca0fa9b0afc95178d683a2abd655b447fa5f44574cf9eb6966f0cd",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ee913ad5475b005e001477565a50133f9bd88c36f102856163e91b0013f88ff0",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-husky-ripcurrent-17.0-15681527.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\husky_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 8",
+  "codename": "shiba",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "b492e45de5fdd29248bce317b6f3b69758d09de8",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "febd59de5c548d536f1e0bb7e5bd36f8a7be6d7cf0ca7716733dae778866ca84",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "932c98fe4cd91ced2d6fc78fbf2d9a14e1cd72fb29e5fe521a2a8cd39f0ac8d1",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-shiba-ripcurrent-17.0-15681527.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\shiba_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel Fold",
+  "codename": "felix",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "24af34d66defe8e8939922b540b9d2bd9dab6b5e",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "bf7bf20ef693fbebdb66ae422a12fbecf4c2670e4a9512e9b112567b307e669d",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "bde8e292b89515ea5af4c19c9cad35e9c986031001482e6e8aa6174bc74b30d8",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-felix-felix-17.0-15902555.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\felix_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel Tablet",
+  "codename": "tangorpro",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "e6a5b2ce6164c36be6d3ab800b54fb2a986dbf07",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "bb384c96a717f9e672fa393e3fb31d017c8df3d65c8a427e965372e73b7cfe47",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "331e91b2952e9bd424214da468f392777054ae6a10f8f93419c786c816af58a4",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-tangorpro-tangorpro-17.0-15902555.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\tangorpro_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 7a",
+  "codename": "lynx",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "cd0923175357a3a77c9124350f55c8c87633de25",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "bcba92ec9d4d991221818d1f3a19e28f538fcbe63499cf70dc588579960673a2",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "2dd5b191462fd582da828182b66aafeba4368fef23a2d51d97dd99ecd2ec476c",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-lynx-lynx-17.0-15902555.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\lynx_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 7 Pro",
+  "codename": "cheetah",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "94b18966e3c49e8cf6df235f6003775f6da5a444",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "4041a8295a639d03a67fb9b677da4dc2e42736c7908a6b39515c666fd46c9acd",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "167e73dd8b79544663f3a2b3e686b44a1ba6a8501c2c30978e3bad062802e418",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-cheetah-cloudripper-17.0-15902555.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\cheetah_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 7",
+  "codename": "panther",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "11acf5e4d39610ed5dacfd2fddce983af6fe2955",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "1122bd37f46fbccc533289e134b09a834e9a09ce63f58f79b60cc042baf2a76e",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "init_boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b",
+    "rollback_index": 1796083200,
+    "rollback_location": 4,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ecfd81c0c20a73bb9c3ff3dd3e1e3214ff3022bc33ab81422bc9977af053ec0b",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-panther-cloudripper-17.0-15902555.img",
+   "init_boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\panther_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 6a",
+  "codename": "bluejay",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "62eccb5c72df58d09ecd63caf1ef6bbf39ad394ea2df9bb6f7885fd3a5860416",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "57bd5ccfa71bc8864d929a25af28fe6c99b4e557",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "4322398305477ac660e903db3202f9c800c5425ca40ed6ea3fc1190be44578c2",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "62eccb5c72df58d09ecd63caf1ef6bbf39ad394ea2df9bb6f7885fd3a5860416",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "62eccb5c72df58d09ecd63caf1ef6bbf39ad394ea2df9bb6f7885fd3a5860416",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "62eccb5c72df58d09ecd63caf1ef6bbf39ad394ea2df9bb6f7885fd3a5860416",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "62eccb5c72df58d09ecd63caf1ef6bbf39ad394ea2df9bb6f7885fd3a5860416",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-bluejay-bluejay-17.0-15681480.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\bluejay_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 6 Pro",
+  "codename": "raven",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "b8acaea1e8b8b992de333f63c622e4541a0ff4d753b9513d9e6cdcf7e734e9b8",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "f9656f23bfc1893ff923ecee83757534dddea2d0",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "a9e9d0a94e9bc1a40084f093645c8c459e465530550cd2b7e938b1e80ce289e2",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b8acaea1e8b8b992de333f63c622e4541a0ff4d753b9513d9e6cdcf7e734e9b8",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b8acaea1e8b8b992de333f63c622e4541a0ff4d753b9513d9e6cdcf7e734e9b8",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b8acaea1e8b8b992de333f63c622e4541a0ff4d753b9513d9e6cdcf7e734e9b8",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "b8acaea1e8b8b992de333f63c622e4541a0ff4d753b9513d9e6cdcf7e734e9b8",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-raven-slider-17.0-15681480.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\raven_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 6",
+  "codename": "oriole",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "1e855dfea9d3faf45275e9018800cef7efe48188999b046ca7b7c9d4dd1984bd",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "6a4e91a81a897214e83c751153fc242f73649270",
+  "avb_bits": 4096,
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "3ab01e953b5503499ca5e071490221c54ae8146021cb15ae110568e3cb5fa713",
+  "security_patch": {
+   "system": "2026-12-01",
+   "vendor": "2026-10-05",
+   "boot": "2026-10-05"
+  },
+  "fingerprint": "google/generic_system_google/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "1e855dfea9d3faf45275e9018800cef7efe48188999b046ca7b7c9d4dd1984bd",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "1e855dfea9d3faf45275e9018800cef7efe48188999b046ca7b7c9d4dd1984bd",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "1e855dfea9d3faf45275e9018800cef7efe48188999b046ca7b7c9d4dd1984bd",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_vendor",
+    "algorithm": "SHA256_RSA4096",
+    "key": "1e855dfea9d3faf45275e9018800cef7efe48188999b046ca7b7c9d4dd1984bd",
+    "rollback_index": 1796083200,
+    "rollback_location": 3,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-oriole-slider-17.0-15681480.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vbmeta_vendor.img",
+   "vendor_boot.img"
+  ],
+  "folder": "CalyxOS_avb_audit\\oriole_8.0.6.20"
+ },
+ {
+  "device": "Motorola moto g 5G - 2024",
+  "codename": "fogo",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "9afeba34bb249b5cf12c83ce5004b99ad6b9704ffd1c74b0ad993cfb6a148829",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "5d66bb45919b20b215ce15019e4b75177f186933",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "215d8c70fc03f3fa152a3d9ae30ac01d9d62279e5e7c1cec63c3edb7c44164aa",
+  "security_patch": {
+   "system": "2026-10-01",
+   "vendor": "2026-10-01",
+   "boot": "2026-10-01"
+  },
+  "fingerprint": "motorola/calyx_fogo/fogo:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9afeba34bb249b5cf12c83ce5004b99ad6b9704ffd1c74b0ad993cfb6a148829",
+    "rollback_index": 31,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "9afeba34bb249b5cf12c83ce5004b99ad6b9704ffd1c74b0ad993cfb6a148829",
+    "rollback_index": 31,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "1_abl.img",
+   "1_xbl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\fogo_8.0.6.20"
+ },
+ {
+  "device": "Motorola moto g84 5G",
+  "codename": "bangkk",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "701182c71c53930d8b3b34924cb7a55cb13261e89717b8d440960d4bebc9b402",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "7d164baee9d7bb875c2c78e5c8340aa66856fcfa",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "1cfc24ad77243f09df3dd5614bb19233a81fda588b12905bf8c908630aafdc7f",
+  "security_patch": {
+   "system": "2026-10-01",
+   "vendor": "2026-10-01",
+   "boot": "2026-10-01"
+  },
+  "fingerprint": "motorola/calyx_bangkk/bangkk:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "701182c71c53930d8b3b34924cb7a55cb13261e89717b8d440960d4bebc9b402",
+    "rollback_index": 36,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "701182c71c53930d8b3b34924cb7a55cb13261e89717b8d440960d4bebc9b402",
+    "rollback_index": 36,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "1_abl.img",
+   "1_xbl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\bangkk_8.0.6.20"
+ },
+ {
+  "device": "Motorola moto g34 5G and g45 5G",
+  "codename": "fogos",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "4cb8ba1694126a92e93ed601a8549c9d9aede27bd1836be09614c03eca60558b",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "d41aab670e00878c9e680baa2d3378a9e0f84555",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "925fadb508ee3972a224afaaea20eb0ffc728c5e96f3d4d4fb9487dae083e918",
+  "security_patch": {
+   "system": "2026-11-01",
+   "vendor": "2026-11-01",
+   "boot": "2026-11-01"
+  },
+  "fingerprint": "motorola/calyx_fogos/fogos:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "4cb8ba1694126a92e93ed601a8549c9d9aede27bd1836be09614c03eca60558b",
+    "rollback_index": 36,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "4cb8ba1694126a92e93ed601a8549c9d9aede27bd1836be09614c03eca60558b",
+    "rollback_index": 36,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "0_abl.img",
+   "0_xbl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\fogos_8.0.6.20"
+ },
+ {
+  "device": "Motorola moto g52",
+  "codename": "rhode",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "0acbc2908c7f42dedc86ccf2ef484dde0c46980f65b680e666e4cb3ff48cd132",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "0f554cce2a85a06108801c24cd5d048714c2d567",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "c6bcdb41dfa6f2ed0e5fea1af641cdeb9313c2b75f5ce1319dd1e12398c089b2",
+  "security_patch": {
+   "system": "2025-03-01",
+   "vendor": "2025-03-01",
+   "boot": "2025-03-01"
+  },
+  "fingerprint": "motorola/calyx_rhode/rhode:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "0acbc2908c7f42dedc86ccf2ef484dde0c46980f65b680e666e4cb3ff48cd132",
+    "rollback_index": 24,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "0acbc2908c7f42dedc86ccf2ef484dde0c46980f65b680e666e4cb3ff48cd132",
+    "rollback_index": 24,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "1_abl.img",
+   "1_xbl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\rhode_8.0.6.20"
+ },
+ {
+  "device": "Motorola moto g42",
+  "codename": "hawao",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "79d64bb84c24baccf300b84a365bcf3711e15e592151e704b8a3292f249acd1b",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "38a84d3558d445d559069189144eedfbe57a498f",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "6034307471f86d5d99cd5623870d2a571aeca6a531f5c3d56e07eeca26f9ae9f",
+  "security_patch": {
+   "system": "2025-06-01",
+   "vendor": "2025-06-01",
+   "boot": "2025-06-01"
+  },
+  "fingerprint": "motorola/calyx_hawao/hawao:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "79d64bb84c24baccf300b84a365bcf3711e15e592151e704b8a3292f249acd1b",
+    "rollback_index": 25,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "79d64bb84c24baccf300b84a365bcf3711e15e592151e704b8a3292f249acd1b",
+    "rollback_index": 25,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "1_abl.img",
+   "1_xbl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\hawao_8.0.6.20"
+ },
+ {
+  "device": "Motorola moto g32",
+  "codename": "devon",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "ec55341005e4864e1b5435cec7a541d9b33a8ad7d7946584dc5cfd8a48b36566",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "f2a4be9f8611d6e06608d579cf7645786461ff03",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "1d62290f746d0719412e8ad2fb14fc4e0e7375850339f8ea699c39ff3a348d32",
+  "security_patch": {
+   "system": "2025-08-01",
+   "vendor": "2025-08-01",
+   "boot": "2025-08-01"
+  },
+  "fingerprint": "motorola/calyx_devon/devon:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ec55341005e4864e1b5435cec7a541d9b33a8ad7d7946584dc5cfd8a48b36566",
+    "rollback_index": 29,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ec55341005e4864e1b5435cec7a541d9b33a8ad7d7946584dc5cfd8a48b36566",
+    "rollback_index": 29,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "0_xbl.img",
+   "1_abl.img",
+   "1_xbl_config.img",
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\devon_8.0.6.20"
+ },
+ {
+  "device": "SHIFTphone 8",
+  "codename": "otter",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "6a0baa0465829fabb6e61b0404b69b447f0358818abb1e04be2b772dd6d70207",
+  "verifiedbootstate": "green",
+  "notice": [
+   "Nel file abl.img compaiono stringhe da certificato di prova: General Use Test Key (for testing 13 only). Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare.",
+   "Nel file xbl.img compaiono stringhe da certificato di prova: General Use Test Key (for testing 13 only). Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare.",
+   "Nel file xbl_config.img compaiono stringhe da certificato di prova: General Use Test Key (for testing 13 only). Spesso è solo il valore predefinito degli strumenti di firma (es. Qualcomm), da verificare."
+  ],
+  "avb_sha1": "e55072a4f59e99026962a521cf63c2367b362c5b",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave compilata nel bootloader (abl.img)",
+  "platform": "Qualcomm",
+  "verified_boot_hash": "80683919448206c79ad5a2e34ebfbbbcfb2ee9caf403ef221cc3f0e43bf0b95a",
+  "security_patch": {
+   "system": "2026-12-05",
+   "vendor": "2026-12-05",
+   "boot": "2026-12-05"
+  },
+  "fingerprint": "SHIFT/calyx_otter/otter:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "6a0baa0465829fabb6e61b0404b69b447f0358818abb1e04be2b772dd6d70207",
+    "rollback_index": 0,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "6a0baa0465829fabb6e61b0404b69b447f0358818abb1e04be2b772dd6d70207",
+    "rollback_index": 1796428800,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "0_abl.img",
+   "0_xbl.img",
+   "0_xbl_config.img",
+   "abl.img",
+   "boot.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\otter_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 5a (5G)",
+  "codename": "barbet",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "d4e69324610d0d3365e2e1968b673cced4a99cf247b2b05e408c2e1c2280e5dc",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "e6302f3cdb3992a6941208a26b6343945def993b",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "d41dacfd5913d8cc463c049a87200fcd7ba1f3f141d423c4575198dd76035fb0",
+  "security_patch": {
+   "system": "2024-08-05",
+   "vendor": "2024-08-05",
+   "boot": "2024-08-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "d4e69324610d0d3365e2e1968b673cced4a99cf247b2b05e408c2e1c2280e5dc",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "d4e69324610d0d3365e2e1968b673cced4a99cf247b2b05e408c2e1c2280e5dc",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "d4e69324610d0d3365e2e1968b673cced4a99cf247b2b05e408c2e1c2280e5dc",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-barbet-b9-0.6-10898944.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\barbet_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 5",
+  "codename": "redfin",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "ed180e99a5955910f66882d75f1050b978fc79c5bbc7152118bc9d638e7d39ba",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "df1948073ba30b679b9abadee427f71ec7e86468",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "abe291cfe73ad0367153948c27e037d35142efd4f00c4fa6062446eedb12a330",
+  "security_patch": {
+   "system": "2023-11-05",
+   "vendor": "2023-11-05",
+   "boot": "2023-11-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ed180e99a5955910f66882d75f1050b978fc79c5bbc7152118bc9d638e7d39ba",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ed180e99a5955910f66882d75f1050b978fc79c5bbc7152118bc9d638e7d39ba",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "ed180e99a5955910f66882d75f1050b978fc79c5bbc7152118bc9d638e7d39ba",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-redfin-r3-0.6-10489834.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\redfin_8.0.6.20"
+ },
+ {
+  "device": "Google Pixel 4a (5G)",
+  "codename": "bramble",
+  "version": "8.0.6.20",
+  "android": 17,
+  "avb": "3582dabba66b18067426ab2930974d6bed25b6689e37b66797aaebf06c1f55c6",
+  "verifiedbootstate": "yellow",
+  "notice": [
+   "La chiave coincide con quella pubblicata nel JSON di ingresso."
+  ],
+  "avb_sha1": "c87f707e0fd35c90243357269cf78d94cb50b982",
+  "avb_bits": 4096,
+  "avb_key_type": "RSA-4096",
+  "verifiedbootstate_basis": "chiave AVB personalizzata nel pacchetto (avb_custom_key.img) da caricare con fastboot flash avb_custom_key",
+  "platform": "Google Pixel",
+  "verified_boot_hash": "ece8005b613ae5a1c95619453a1c1e73f029573f2f8e9a2efef8ab14d63dfca3",
+  "security_patch": {
+   "system": "2023-11-05",
+   "vendor": "2023-11-05",
+   "boot": "2023-11-05"
+  },
+  "fingerprint": "Android/generic_system/generic:17/CP2A.260605.016/260800620:user/release-keys",
+  "chain": [
+   {
+    "partition": "vbmeta",
+    "algorithm": "SHA256_RSA4096",
+    "key": "3582dabba66b18067426ab2930974d6bed25b6689e37b66797aaebf06c1f55c6",
+    "rollback_index": 1796083200,
+    "signature": "ok",
+    "tool": "avbtool 1.4.0"
+   },
+   {
+    "partition": "boot",
+    "algorithm": "SHA256_RSA4096",
+    "key": "3582dabba66b18067426ab2930974d6bed25b6689e37b66797aaebf06c1f55c6",
+    "rollback_index": 1796083200,
+    "rollback_location": 2,
+    "signature": "ok",
+    "pinned_key_match": true
+   },
+   {
+    "partition": "vbmeta_system",
+    "algorithm": "SHA256_RSA4096",
+    "key": "3582dabba66b18067426ab2930974d6bed25b6689e37b66797aaebf06c1f55c6",
+    "rollback_index": 1796083200,
+    "rollback_location": 1,
+    "signature": "ok",
+    "pinned_key_match": true
+   }
+  ],
+  "files": [
+   "abl.img",
+   "avb_custom_key.img",
+   "boot.img",
+   "bootloader-bramble-b5-0.6-10489838.img",
+   "vbmeta.img",
+   "vbmeta_system.img",
+   "vendor_boot.img",
+   "xbl.img",
+   "xbl_config.img"
+  ],
+  "folder": "CalyxOS_excluded_avb_audit\\bramble_8.0.6.20"
+ }
+]

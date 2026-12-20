@@ -1,0 +1,101 @@
+[
+ {
+  "device": "Motorola moto g 5G - 2024",
+  "codename": "fogo",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/fogo/17/fogo-factory-260800620.zip",
+  "sha256": "0bfe84d60383900c4cff6b22a1a87930fa700160a1f5c0494af80678ca46da1f",
+  "avb": "9afeba34bb249b5cf12c83ce5004b99ad6b9704ffd1c74b0ad993cfb6a148829"
+ },
+ {
+  "device": "Motorola moto g84 5G",
+  "codename": "bangkk",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800620.zip",
+  "sha256": "c2363e79bea6463b255a566b9aaf1d5f96dfc89e9c5c7125d814edbfd2b0830b",
+  "avb": "701182c71c53930d8b3b34924cb7a55cb13261e89717b8d440960d4bebc9b402"
+ },
+ {
+  "device": "Motorola moto g34 5G and g45 5G",
+  "codename": "fogos",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/fogos/17/fogos-factory-260800620.zip",
+  "sha256": "f83e8d838a7fb25ea0273c3c0c8b63636125ecbe458d04d0608d5c58a917ff97",
+  "avb": "4cb8ba1694126a92e93ed601a8549c9d9aede27bd1836be09614c03eca60558b"
+ },
+ {
+  "device": "Motorola moto g52",
+  "codename": "rhode",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/rhode/17/rhode-factory-260800620.zip",
+  "sha256": "ab3ed4c7d78aa65d31e479facf084997d361c90c2900ec924af2bc869af35ccd",
+  "avb": "0acbc2908c7f42dedc86ccf2ef484dde0c46980f65b680e666e4cb3ff48cd132"
+ },
+ {
+  "device": "Motorola moto g42",
+  "codename": "hawao",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/hawao/17/hawao-factory-260800620.zip",
+  "sha256": "303356f9bf8adc9fe7c4d57490adf76062c32dd0e3e994f22df02327e1eb25e9",
+  "avb": "79d64bb84c24baccf300b84a365bcf3711e15e592151e704b8a3292f249acd1b"
+ },
+ {
+  "device": "Motorola moto g32",
+  "codename": "devon",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/devon/17/devon-factory-260800620.zip",
+  "sha256": "9c286533f86e3c142c2a812c16d7471fbf57bd77f733074044da306ce1ca9a50",
+  "avb": "ec55341005e4864e1b5435cec7a541d9b33a8ad7d7946584dc5cfd8a48b36566"
+ },
+ {
+  "device": "SHIFTphone 8",
+  "codename": "otter",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/otter/17/otter-factory-260800620.zip",
+  "sha256": "96f6383e4895defc14c6cdab6b1dbff8122d1a9295031f54364e529258f1889e"
+ },
+ {
+  "device": "Google Pixel 5a (5G)",
+  "codename": "barbet",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/barbet/17/barbet-factory-260800620.zip",
+  "sha256": "f01e63b9aef33ff315fb508c2a65518700b3b81313e70aed5d81eff8e424e7ad",
+  "avb": "d4e69324610d0d3365e2e1968b673cced4a99cf247b2b05e408c2e1c2280e5dc"
+ },
+ {
+  "device": "Google Pixel 5",
+  "codename": "redfin",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/redfin/17/redfin-factory-260800620.zip",
+  "sha256": "e522d94f1cfdc05ed3a4fc30181c0fbd43a8b9b1c269797b91f315f32ca835fa",
+  "avb": "ed180e99a5955910f66882d75f1050b978fc79c5bbc7152118bc9d638e7d39ba"
+ },
+ {
+  "device": "Google Pixel 4a (5G)",
+  "codename": "bramble",
+  "version": "8.0.6.20",
+  "android": 17,
+  "date": "2026-12-08",
+  "url": "https://release.calyxos.org/factory/bramble/17/bramble-factory-260800620.zip",
+  "sha256": "52dedebe2005a66f7a1652b7cc5c4774b1a94bcb795315a9e2f2b2320c188962",
+  "avb": "3582dabba66b18067426ab2930974d6bed25b6689e37b66797aaebf06c1f55c6"
+ }
+]
