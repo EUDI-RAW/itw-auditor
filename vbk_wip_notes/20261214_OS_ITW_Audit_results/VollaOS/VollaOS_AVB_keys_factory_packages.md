@@ -1,8 +1,8 @@
 # VollaOS AVB keys: seven Volla devices
 
-**Analysis date:** 12 December 2026 (Volla Phone and Volla Phone X added on 13 December 2026)
+**Analysis date:** 12 December 2026 (Volla Phone and Volla Phone X added on 13 December 2026; OTA packages added on 25 December 2026, section 2.6)
 **Subject:** AVB keys and bootloaders of the latest VollaOS factory images distributed through UBports Installer, to check what emerged on the Volla Phone Plinius (iodéOS) and the Volla Tablet (/e/OS)
-**Outcome in short:** **confirmed across the whole line.** All seven VollaOS builds sign the top-level `vbmeta` with the **public AOSP test key `testkey_rsa2048`**, and all seven `lk` bootloaders contain its RSA modulus as a trusted key. On the Volla Phone X the top-level `vbmeta` is not a partition of its own, but sits in the AVB footer of `boot.img` (section 2.4). Volla devices therefore report **green with a test key**, whatever the OS: VollaOS, /e/OS or iodéOS.
+**Outcome in short:** **confirmed across the whole line.** All seven VollaOS builds sign the top-level `vbmeta` with the **public AOSP test key `testkey_rsa2048`**, and all seven `lk` bootloaders contain its RSA modulus as a trusted key. On the Volla Phone X the top-level `vbmeta` is not a partition of its own, but sits in the AVB footer of `boot.img` (section 2.4). Volla devices therefore report **green with a test key**, whatever the OS: VollaOS, /e/OS or iodéOS. **The latest OTA builds (25 December 2026) do not change this:** every public stable and beta build, Android 16 and the first Android 17 beta included, still signs with `testkey_rsa2048`, and every `lk` still trusts it (section 2.6).
 
 ---
 
@@ -94,7 +94,7 @@ The five most recent builds use the **same three keys** (RSA-2048) for the chain
 | /e/OS 4.5.1 `mimir` | 3,012,288 | `0676010c2271b1b6…` | ✅ |
 | iodéOS 7.11 `ansuz` | 3,268,608 | `6c50ef0c6d0009e8…` | ✅ |
 
-- **/e/OS and iodéOS ship `lk` images that differ from VollaOS's** for the same model, but with the same trusted key: `testkey_rsa2048`.
+- **/e/OS and iodéOS ship `lk` images that differ from those of the VollaOS packages above** for the same model, but with the same trusted key: `testkey_rsa2048`. They are in fact the newer Volla bootloaders: the /e/OS `mimir` `lk` is the one of VollaOS 16.0, and the iodéOS `ansuz` `lk` the one of VollaOS 16.0 and 17.0 beta (section 2.6).
 - The strings of two `lk` images (VollaOS `vidofnir` and /e/OS `mimir`) mention Gigaset, probably as the hardware manufacturer.
 
 ### 2.4 First generation: vbmeta in the `boot.img` footer and chain in `system`/`vendor`
@@ -122,6 +122,31 @@ Analysis of 14 December 2026 on the 7 available `lk` images (5 VollaOS, /e/OS `m
 - **Teracube 2s:** its `lk` holds K0, `testkey_rsa2048` and the /e/OS key `bf7cb6d5…` in three consecutive blocks. If this is a list of keys trusted for AVB, the Teracube 2s would also accept as green an OS signed with the test key. To be verified.
 - **Limitation:** the bytes alone do not show which of these keys the bootloader uses for AVB. Establishing it requires disassembling the verification function (`avb_hal_verify_public_key`).
 
+### 2.6 Latest OTA packages (25 December 2026)
+
+**Source:** `https://ota.volla.tech/`, the server used by the VollaOS system updater, with the full OTA packages of every build. For each device I took the latest stable and beta package, plus the two packages dated like the audited factory images (`mimameid` 12.1 of 28 February 2024, `algiz` 14.0 of 24 November 2024): 17 packages in all. The partitions were extracted from the A/B `payload.bin` (on the first generation, from the ZIP) and checked against the SHA-256 recorded in the payload manifest. Script and results: `/Volla_OTA_firmware/` of the notes repository.
+
+| Codename | Package | Build | `vbmeta` key | `testkey_rsa2048` in `lk` | `lk` (SHA-256, start) | `lk` compared with the audit |
+|---|---|---|---|:---:|---|---|
+| `mimameid` | 12.1 stable 2024-02-28 | — | `testkey_rsa2048` | ✅ | `857ab6ad8e418437` | **identical** (once the 4 KiB padding is removed) |
+| `mimameid` | 16.0 beta 2026-06-18 | #28 | `testkey_rsa2048` | ✅ | `a5f97f449b1e95b8` | changed |
+| `mimameid` | 16.0 stable 2026-11-23 | #52 | `testkey_rsa2048` | ✅ | `a5f97f449b1e95b8` | changed (same as the beta) |
+| `algiz` | 14.0 stable 2024-11-24 | — | `testkey_rsa2048` | ✅ | `0292398f372c7fa4` | **identical** (once the padding is removed) |
+| `algiz` | 16.0 beta 2026-06-18 | #22 | `testkey_rsa2048` | ✅ | `cc74c19e9f7c6426` | changed |
+| `algiz` | 16.0 stable 2026-10-15 | #38 | `testkey_rsa2048` | ✅ | `cc74c19e9f7c6426` | changed (same as the beta) |
+| `vidofnir` | 16.0 beta 2026-06-18 / stable 2026-11-24 | #52 / #77 | `testkey_rsa2048` | ✅ | `3c54e2a11d08e669` | **unchanged** since 14.0 |
+| `mimir` | 16.0 beta 2026-06-18 / stable 2026-11-25 | #20 / #45 | `testkey_rsa2048` | ✅ | `047f5f69f90350ed` | changed; **identical to the /e/OS 4.5.1 `lk`** |
+| `ansuz` | 16.0 stable 2026-11-24 | #126 | `testkey_rsa2048` | ✅ | `6c50ef0c6d0009e8` | changed; **identical to the iodéOS 7.11 `lk`** |
+| `ansuz` | **17.0 beta 2026-12-23** | #27 | `testkey_rsa2048` | ✅ | `6c50ef0c6d0009e8` | same as 16.0 |
+| `yggdrasil` | 12.1 beta 2025-06-17 / stable 2026-09-08 | — | `testkey_rsa2048` (`boot.img` footer) | ✅ | `ab3fee31b76916dd` | the same `lk` as the 11.1 build of 2022 (`k63v2_64_bsp`) |
+| `yggdrasilx` | 12.1 beta 2025-06-17 / stable 2026-09-08 | — | `testkey_rsa2048` (`boot.img` footer) | ✅ | `8c6a76cb54cdf065` | same in beta and stable |
+
+- **No public build has moved to a production key.** `vbmeta` (or the `boot.img` footer on the first generation) is signed with `testkey_rsa2048` on every build, and every `lk` contains its modulus.
+- **The bootloaders were updated, the trusted key was not.** `lk` changed between the audited builds and Android 16 on `mimameid`, `algiz`, `mimir` and `ansuz`; on `vidofnir` it is unchanged. Within each Android version, beta and stable share the same `lk`.
+- **The OTA packages match the audited factory images:** for `mimameid` 12.1 and `algiz` 14.0 the OTA `lk` is the audited one, with zero padding to a 4 KiB multiple.
+- **Chained keys:** `vbmeta_system` and `vbmeta_vendor` are still signed with `8ed23080…` and `2e3ed216…` on every A/B device. Their rollback index follows the security patch level (for example 2026-11-01 on the November stable builds, 2026-12-01 on the 17.0 beta); the top-level `vbmeta` keeps rollback index 0.
+- `build_details_cache.json` on the server has wrong sizes and SHA-256 values for 13 packages out of 15, so it can't be used to check the downloads; the payload manifest hashes were used instead.
+
 ## 3. Comparison between OSes on Volla devices
 
 | | VollaOS (7 models) | /e/OS 4.5.1 (`mimir`) | iodéOS 7.11 (`ansuz`) |
@@ -134,7 +159,7 @@ Analysis of 14 December 2026 on the 7 available `lk` images (5 VollaOS, /e/OS `m
 
 ## 4. Conclusions
 
-1. **Confirmed on all seven models:** on every Volla device examined, the `lk` bootloader trusts the public test key `testkey_rsa2048`, and every OS (VollaOS, /e/OS, iodéOS) signs the top-level `vbmeta` with it. The real data in the Volla registry (44 builds out of 45) agree.
+1. **Confirmed on all seven models, up to the latest OTA builds (section 2.6):** on every Volla device examined, the `lk` bootloader trusts the public test key `testkey_rsa2048`, and every OS (VollaOS, /e/OS, iodéOS) signs the top-level `vbmeta` with it. The real data in the Volla registry (44 builds out of 45) agree.
 2. **The problem lies in the Volla bootloader, not in the OSes.** As long as `lk` only accepts `testkey_rsa2048`, no OS can be green with its own key. Anyone, even with a locked bootloader, can sign with that key an OS that the device boots and attests as green.
 3. **In our checks:**
    - **io-wallet:** the hardware key attestation fallback rejects every Volla device, because the AOSP blocklist applies to the green state too. In the standard flow Play Integrity shouldn't pass, because these OSes don't have certified Google services. So Volla devices are not supported today.
@@ -148,6 +173,7 @@ Analysis of 14 December 2026 on the 7 available `lk` images (5 VollaOS, /e/OS `m
 
 - I verified that the key's modulus is present in `lk`, not the code that uses it, nor that `lk` is accepted by the preloader through the MediaTek secure boot chain.
 - The green state is confirmed by the Volla registry data, not by an attestation export analysed directly.
+- Section 2.6 covers the public OTA packages only. Internal or pre-release builds may be signed differently.
 - For Volla Phone and Volla Phone X: analysis run by the user with `avb_firmware_audit.py`; I don't have the extracted images. `system` and `vendor` were not analysed, so the part of the chain they hold is not verified.
 
 ## 6. Reproduction
