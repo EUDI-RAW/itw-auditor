@@ -11,7 +11,7 @@ Device information (_manufacturer, model, Android version / OS build fingerprint
 
 ### Android OS without GMS/MADA certification
 
-_Status as of December 19, 2026_
+_Status as of December 27, 2026_
 
 ------------
 
@@ -19,7 +19,19 @@ _Status as of December 19, 2026_
 
 An automated (machine-to-machine) mechanism for verifying the integrity of [lockable-bootloader devices supported by CalyxOS](https://calyxos.org/install/verify/#boot-verification) isn't available (yet).
 
-All listed devices can't fully pass the registration and attestation process while running CalyxOS with locked bootloader = only partial exports can be saved/shared from ITW ATT Auditor.
+Pending the official signed list, the ITW ATT Auditor backend has been temporarily set up with the AVB keys proposed by CalyxOS as extra trusted keys. Therefore, most locked-bootloader devices supported by CalyxOS are expected to pass both registration and assertion.
+
+> The following devices are **NOT expected to fully pass both steps** :
+> 
+> - Fairphone 5 (FP5)
+> - Fairphone Gen.6/6+ (FP6)
+> 
+> - Motorola moto g 5G - 2024 (fogo)
+> - Motorola moto g32 (devon)
+> - Motorola moto g34 5G / g45 5G (fogos)
+> - Motorola moto g42 (hawao)
+> - Motorola moto g52 (rhode)
+> - Motorola moto g84 5G (bangkk)
 
 -----------
 
@@ -36,9 +48,15 @@ Some devices can't fully pass the registration + assertion process while running
 > 
 > - Gigaset GS6/GS6 Pro (GS6_Venus)
 > 
+> - Google Pixel 7 (panther)
+> - Google Pixel 8 (shiba)
+> - Google Pixel Tablet (tangorpro)
+> 
 > - SHIFTphone 8 (otter)
 > 
 > - Teracube 2s (sapphire)
+>
+> For the Google Pixel devices, the /e/OS custom AVB keys have been added to the ITW ATT Auditor backend as extra trusted keys.
 
 ---------------
 
@@ -59,6 +77,15 @@ The ITW ATT Auditor backend has already been set up in accordance with iodé's o
 > - Google Pixel 3, 4, 4a, 4a (5G) and 5
 > - Fairphone 4
 > - SHIFT6mq
+> 
+> - Fairphone 5 (FP5)
+> - Fairphone Gen.6/6+ (FP6)
+> 
+> - Motorola moto g32 (devon)
+> - Motorola moto g42 (hawao)
+> - Motorola moto g52 (rhode)
+> 
+> - SHIFTphone 8 (otter)
 
 ----------------
 
