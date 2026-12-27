@@ -1,0 +1,32 @@
+{
+  "manufacturer": "Google",
+  "brand": "google",
+  "model": "Pixel 10a",
+  "device": "stallion",
+  "product": "stallion",
+  "fingerprint": "google\/stallion\/stallion:17\/CP4A.261205.008.B4\/2026121601:user\/release-keys",
+  "release": "17",
+  "securityPatch": "2026-12-05",
+  "hardware": "stallion",
+  "board": "stallion",
+  "bootloader": "stallion-17.0-16433847",
+  "socManufacturer": "Google",
+  "socModel": "Tensor G4",
+  "bootState": {
+    "verifiedBootState": "green",
+    "vbmetaDeviceState": "locked",
+    "flashLocked": "1",
+    "vbmetaAvbVersion": "1.4",
+    "vbmetaDigest": "04d11b71b14341c0f83a4a2015f6b994cbc2f360079d9305015923d64eb61373",
+    "warrantyBit": null
+  },
+  "sdkInt": 37,
+  "firstApiLevel": 35,
+  "hardwareAttestationSupported": true,
+  "appAttestKeySupported": true,
+  "strongBox": true,
+  "appVersion": "0.1.1",
+  "appSigningCertificateDigests": [
+    "477cf555b636125b7bdaf126b694f3b990fdc4f8ae5247fdd29296becd160053"
+  ]
+}
