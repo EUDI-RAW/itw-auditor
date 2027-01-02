@@ -35,11 +35,11 @@ Pending the official signed list, the ITW ATT Auditor backend has been temporari
 
 -----------
 
-### **`/e/OS`** : `work in progress` 
+### **`/e/OS`** : `just launched`
 
-An automated (machine-to-machine) mechanism for verifying the integrity of [lockable-bootloader devices supported by /e/OS](https://doc.e.foundation/devices/?channel=official&verified-boot=yes) isn't available (yet). 
+On January 2nd 2027 e Foundation has published the official pages for [Play Integrity Alternative](https://e.foundation/play-integrity-alternative/) of its supported devices with locked bootloader.
 
-Some devices can't fully pass the registration + assertion process while running /e/OS even with locked bootloader = only partial exports can be saved/shared from ITW ATT Auditor.
+The ITW ATT Auditor backend has already been set up in accordance with e Foundation's official instructions. Therefore, most locked-bootloader devices supported by /e/OS and listed on the developer guide are expected to pass both registration and assertion.
 
 > The following devices running /e/OS with locked bootloader are **expected to pass both registration and assertion by now** :
 > 
@@ -55,8 +55,6 @@ Some devices can't fully pass the registration + assertion process while running
 > - SHIFTphone 8 (otter)
 > 
 > - Teracube 2s (sapphire)
->
-> For the Google Pixel devices, the /e/OS custom AVB keys have been added to the ITW ATT Auditor backend as extra trusted keys.
 
 ---------------
 
