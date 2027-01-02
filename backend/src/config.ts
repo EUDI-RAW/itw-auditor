@@ -1,4 +1,5 @@
 import * as crypto from 'crypto';
+import { EOsAllowlist } from './eosAllowlist';
 import { GrapheneOsAllowlist } from './grapheneosAllowlist';
 import { IodeOsAllowlist } from './iodeosAllowlist';
 
@@ -125,4 +126,20 @@ export const getIodeOsAllowlist = async () => {
   });
   await iodeOsAllowlist.ensureFresh();
   return iodeOsAllowlist;
+};
+
+let eOsAllowlist: EOsAllowlist | undefined;
+
+/**
+ * Gets the /e/OS allowlist of the serverless instance, refreshed at most every 24 hours.
+ * EOS_ALLOWED_SIGNERS optionally overrides the pinned /e/OS allowed_signers.
+ * @returns the {@link EOsAllowlist}.
+ */
+export const getEOsAllowlist = async () => {
+  eOsAllowlist ??= new EOsAllowlist({
+    allowedSigners: process.env.EOS_ALLOWED_SIGNERS || undefined,
+    timeoutMs: 5000,
+  });
+  await eOsAllowlist.ensureFresh();
+  return eOsAllowlist;
 };

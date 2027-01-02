@@ -41,6 +41,11 @@ export type AttestationPolicy = {
    */
   iodeOsBootKeys?: ReadonlySet<string>;
   /**
+   * The allowed verified boot keys (hex, case insensitive) of /e/OS, from the list signed by e Foundation.
+   * None by default.
+   */
+  eOsBootKeys?: ReadonlySet<string>;
+  /**
    * Additional verified boot keys (hex, case insensitive) of self-signed OSes trusted by the operator of
    * the backend, e.g. for tests with an OS which doesn't publish a signed list. None by default.
    */
@@ -52,10 +57,11 @@ export type AttestationPolicy = {
  * - stock: the OS signed by the device manufacturer (verified boot state `Verified`);
  * - grapheneos: GrapheneOS (verified boot state `SelfSigned` with an allowed verified boot key);
  * - iodeos: iodéOS (verified boot state `SelfSigned` with a verified boot key of the list signed by iodé);
+ * - eos: /e/OS (verified boot state `SelfSigned` with a verified boot key of the list signed by e Foundation);
  * - custom: an OS with a verified boot key configured by the operator (verified boot state `SelfSigned`
  *   with a key of {@link AttestationPolicy.extraBootKeys}).
  */
-export type VerifiedOs = 'stock' | 'grapheneos' | 'iodeos' | 'custom';
+export type VerifiedOs = 'stock' | 'grapheneos' | 'iodeos' | 'eos' | 'custom';
 
 /**
  * Error thrown when an attestation record doesn't satisfy the {@link AttestationPolicy}.
@@ -74,7 +80,7 @@ const normalizeHex = (value: string) => value.toLowerCase();
  * This is the 7th step of the key attestation verification, which compares the attestation extension data
  * with the expected values, and it follows the GrapheneOS attestation compatibility guide:
  * the verified boot state must be either `Verified` or `SelfSigned` and, in the latter case,
- * the verified boot key must be one of the allowed ones (GrapheneOS or iodéOS). No patch level is enforced.
+ * the verified boot key must be one of the allowed ones (GrapheneOS, iodéOS or /e/OS). No patch level is enforced.
  * {@link https://developer.android.com/privacy-and-security/security-key-attestation#verifying}
  * {@link https://grapheneos.org/articles/attestation-compatibility-guide}
  * @param record - The parsed {@link AttestationRecord}.
@@ -164,6 +170,9 @@ export const evaluateAttestationPolicy = (
       }
       if (policy.iodeOsBootKeys?.has(normalizeHex(rootOfTrust.verifiedBootKey))) {
         return 'iodeos';
+      }
+      if (policy.eOsBootKeys?.has(normalizeHex(rootOfTrust.verifiedBootKey))) {
+        return 'eos';
       }
       if (policy.extraBootKeys?.has(normalizeHex(rootOfTrust.verifiedBootKey))) {
         return 'custom';

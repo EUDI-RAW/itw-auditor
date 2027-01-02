@@ -1,5 +1,11 @@
 import * as crypto from 'crypto';
-import { getConfig, getGrapheneOsAllowlist, getIodeOsAllowlist, type Config } from './config';
+import {
+  getConfig,
+  getEOsAllowlist,
+  getGrapheneOsAllowlist,
+  getIodeOsAllowlist,
+  type Config,
+} from './config';
 import { describeChain } from './report';
 import {
   issueChallenge,
@@ -41,16 +47,18 @@ const getAllowlists = async (resolved: ServiceDeps) =>
     : {
         grapheneOs: await getGrapheneOsAllowlist(),
         iodeOs: await getIodeOsAllowlist(),
+        eOs: await getEOsAllowlist(),
       };
 
 const getDeps = async (deps?: ServiceDeps) => {
   const resolved = deps ?? { config: getConfig() };
-  const { grapheneOs, iodeOs } = await getAllowlists(resolved);
+  const { grapheneOs, iodeOs, eOs } = await getAllowlists(resolved);
   const options: Omit<AttestationVerificationOptions, 'challenge'> = {
     packageNames: resolved.config.packageNames,
     signatureDigests: resolved.config.signatureDigests,
     trustedSelfSignedBootKeys: grapheneOs?.getKeys() ?? new Set(),
     iodeOsBootKeys: iodeOs?.getKeys() ?? new Set(),
+    eOsBootKeys: eOs?.getKeys() ?? new Set(),
     extraBootKeys: new Set(resolved.config.extraTrustedBootKeys ?? []),
     ...resolved.verificationOptions,
   };
@@ -212,7 +220,7 @@ export const assert = async (
  */
 export const getStatus = async (deps?: ServiceDeps): Promise<JsonResponse> => {
   const resolved = deps ?? { config: getConfig() };
-  const { grapheneOs, iodeOs } = await getAllowlists(resolved);
+  const { grapheneOs, iodeOs, eOs } = await getAllowlists(resolved);
   return {
     status: 200,
     body: {
@@ -227,6 +235,10 @@ export const getStatus = async (deps?: ServiceDeps): Promise<JsonResponse> => {
       iodeOsAllowlist: iodeOs && {
         timestamp: iodeOs.getTimestamp(),
         keys: iodeOs.getKeys().size,
+      },
+      eOsAllowlist: eOs && {
+        timestamp: eOs.getTimestamp(),
+        keys: eOs.getKeys().size,
       },
       extraTrustedBootKeys: {
         keys: resolved.config.extraTrustedBootKeys?.length ?? 0,

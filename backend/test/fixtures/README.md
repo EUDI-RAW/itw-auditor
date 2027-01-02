@@ -47,3 +47,7 @@
   iodéOS (StrongBox, factory provisioned key), which ends with the old Google RSA root certificate (serial e8fa196314d2fa18,
   expired on 2026-05-24). `google-sunfish-leaf-device-clock.pem` is the leaf of a Pixel 4a (Keymaster 4), whose validity starts
   at the device time of the key generation. They are used to check the validity warnings.
+- `eos-attestation.json`, `eos-attestation.json.sig` and `eos-allowed_signers` are the real files published by e Foundation
+  and Murena at https://e.foundation/play-integrity-alternative/ (downloaded on 2027-01-02): the list of the 3 verified boot keys
+  of the official /e/OS builds (timestamp 1795514116), its OpenSSH signature (namespace "attestation keys") and the Ed25519
+  list-signing key of device-OS-app-integrity@e.foundation. Do not reformat these files, otherwise the signature becomes invalid.

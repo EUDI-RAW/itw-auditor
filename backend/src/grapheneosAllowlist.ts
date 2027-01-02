@@ -80,7 +80,7 @@ export type AttestationKeysFile = {
 };
 
 /**
- * Parses and validates an attestation.json file in the GrapheneOS format, also used by iodéOS.
+ * Parses and validates an attestation.json file in the GrapheneOS format, also used by iodéOS and /e/OS.
  * @param json - The content of the file.
  * @param os - The name of the OS, for the error messages.
  * @returns the parsed file.

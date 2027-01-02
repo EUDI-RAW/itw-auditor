@@ -25,7 +25,7 @@ Key attestation policy (registration and fresh attestations), following the [Gra
 - hardware backed (TEE or StrongBox), generated key, expected challenge, package name (`ANDROID_PACKAGE_NAMES`)
 - **locked bootloader** and verified boot state:
   - `Verified` (green, stock OS)
-  - `SelfSigned` (yellow) only with a verified boot key in the **GrapheneOS allowlist** ([attestation.json](https://grapheneos.org/attestation.json) verified with the pinned GrapheneOS SSH key, refreshed every 24 hours, with a bundled snapshot as fallback) or in the **iodéOS allowlist** ([attestation.json](https://gitlab.iode.tech/ota/ota/-/tree/master/signing) verified with the pinned iodé minisign key, the one which signs the iodéOS builds, with the same refresh, snapshot and anti-downgrade rules) or among the keys configured in `EXTRA_TRUSTED_BOOT_KEYS`, a trusted app signing certificate (`ANDROID_SIGNATURE_DIGESTS`) and an app attest key
+  - `SelfSigned` (yellow) only with a verified boot key in the **GrapheneOS allowlist** ([attestation.json](https://grapheneos.org/attestation.json) verified with the pinned GrapheneOS SSH key, refreshed every 24 hours, with a bundled snapshot as fallback) or in the **iodéOS allowlist** ([attestation.json](https://gitlab.iode.tech/ota/ota/-/tree/master/signing) verified with the pinned iodé minisign key, the one which signs the iodéOS builds, with the same refresh, snapshot and anti-downgrade rules) or in the **/e/OS allowlist** ([attestation.json](https://e.foundation/play-integrity-alternative/developer-guide/#keys) verified with the pinned e Foundation SSH key, with the same rules) or among the keys configured in `EXTRA_TRUSTED_BOOT_KEYS`, a trusted app signing certificate (`ANDROID_SIGNATURE_DIGESTS`) and an app attest key
   - `Unverified` and `Failed` are rejected
 - the app attest key, if any, must have only the `ATTEST_KEY` purpose and the same security level, root of trust and app of the attested key
 - no patch level is enforced
@@ -100,8 +100,9 @@ Environment variables:
 | `ANDROID_PACKAGE_NAMES` | no | Comma separated package names, `it.capptests.itwattauditor` by default. |
 | `CHALLENGE_TTL_SECONDS` | no | Validity of the challenges, 300 by default. |
 | `GRAPHENEOS_ALLOWED_SIGNERS` | no | Overrides the pinned GrapheneOS `allowed_signers`, after a key rotation: the content of the file, one key per line. Ed25519 and ECDSA (P-256, P-384, P-521) keys are supported. |
-| `EXTRA_TRUSTED_BOOT_KEYS` | no | Comma separated SHA-256 fingerprints (hex, colons allowed) of the verified boot keys of other self-signed OSes to accept, for your own tests, e.g. with an OS which doesn't publish a signed list. They follow the same rules of the GrapheneOS and iodéOS keys (locked bootloader, app signing certificate, app attest key, AVB test key warnings), and the device is reported as `custom`. A value which is not a SHA-256 fingerprint is ignored, logged and listed by `/api/status`, without affecting the other keys. |
+| `EXTRA_TRUSTED_BOOT_KEYS` | no | Comma separated SHA-256 fingerprints (hex, colons allowed) of the verified boot keys of other self-signed OSes to accept, for your own tests, e.g. with an OS which doesn't publish a signed list. They follow the same rules of the GrapheneOS, iodéOS and /e/OS keys (locked bootloader, app signing certificate, app attest key, AVB test key warnings), and the device is reported as `custom`. A value which is not a SHA-256 fingerprint is ignored, logged and listed by `/api/status`, without affecting the other keys. |
 | `IODEOS_MINISIGN_PUBLIC_KEY` | no | Overrides the pinned iodé minisign public key, after a key rotation: the base64 key line of `minisign.pub` (or the whole file). Verify the new key with its OpenPGP signature (`minisign.pub.sig`, key of dev@iode.tech) first. |
+| `EOS_ALLOWED_SIGNERS` | no | Overrides the pinned /e/OS `allowed_signers` (key of device-OS-app-integrity@e.foundation), after a key rotation: the content of the file. A rotation is announced by signing the new `allowed_signers` with the previous key: verify it first. |
 
 ### Deployment on Vercel
 
@@ -134,7 +135,7 @@ The **Android app** GitHub workflow builds the APK as an artifact: with the `ITW
 ### Test on a device
 
 1. Install the APK, enter the backend URL and copy the app signing digest into `ANDROID_SIGNATURE_DIGESTS` on the backend.
-2. **1. Register**: GrapheneOS and iodéOS require a locked bootloader and an app attest key; stock devices are accepted with the `Verified` state. The response reports the verified OS (`stock`, `grapheneos` or `iodeos`).
+2. **1. Register**: GrapheneOS, iodéOS and /e/OS (in the `SelfSigned` state) require a locked bootloader and an app attest key; stock devices are accepted with the `Verified` state. The response reports the verified OS (`stock`, `grapheneos`, `iodeos`, `eos` or `custom`).
 3. **2. Assert**: the assertion is accepted only through the fresh attestation signed by the registered attest key.
 4. **Share ZIP** / **Save ZIP…** to collect the chains and the reports.
 
