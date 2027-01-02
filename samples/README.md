@@ -11,7 +11,7 @@ Device information (_manufacturer, model, Android version / OS build fingerprint
 
 ### Android OS without GMS/MADA certification
 
-_Status as of December 27, 2026_
+_Status as of January 2, 2027_
 
 ------------
 
